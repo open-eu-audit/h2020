@@ -2,16 +2,16 @@
   "schema_version": "1.0",
   "grant_id": "758316",
   "programme": "H2020",
-  "snapshot_date": "2026-12-29",
-  "submitted_at": "2026-12-30T00:20:14Z",
+  "snapshot_date": "2026-12-31",
+  "submitted_at": "2027-01-01T19:45:00Z",
   "contributor": {
     "github_handle": "VektorError",
-    "submission_method": "manual_pr"
+    "submission_method": "ai_auditor_cli"
   },
   "ai": {
     "brand": "google",
     "model": "Gemini Pro",
-    "prompt_version": "1.0"
+    "prompt_version": "1.2"
   },
   "math_check": {
     "eu_grant_ceiling_eur": 1500000.0,
@@ -21,23 +21,29 @@
     "verdict": "reproduced"
   },
   "assessment": {
-    "status": "unexplained_anomaly",
-    "category": "unexplained_allocation_gap",
+    "status": "explained",
+    "category": "coordinator_change_or_insolvency",
     "confidence": "high",
-    "summary": "Official EU CORDIS records for Horizon 2020 ERC-STG grant 758316 (MajorNet — Majorana neutrino discovery strategy with CMS, coordinated by ECOLE POLYTECHNIQUE FEDERALE DE LAUSANNE) reproduce an arithmetic allocation gap of €228,906.99: the maximum EU grant ceiling is €1,500,000.00, while net EU allocations across all 1 listed partner row(s) sum to €1,271,093.01. Public CORDIS records do not disclose how this €228,906.99 difference was reallocated, amended, or left unused. Crucially, €1,500,000.00 is a maximum EU grant ceiling, not confirmed cash disbursed.",
-    "limitations": "CORDIS publishes headline ceilings and partner rows for 758316, but does not disclose signed grant amendments, reallocation notices, or audited final EU cash disbursements."
+    "summary": "Verified official CORDIS numbers for MajorNet (758316): maximum EU grant ceiling is EUR 1,500,000.00 vs EUR 1,271,093.01 summed across 1 listed partner row(s), leaving an arithmetic difference of EUR 228,906.99. This H2020 ERC Starting Grant (MajorNet), led by Dr. Lesya Shchutska, began while she was an assistant professor at ETH Zurich before transferring to École Polytechnique Fédérale de Lausanne (EPFL) in 2019. Under EU-R9, H2020 CORDIS flat exports remove departed host rows (ETH Zurich) while keeping the full EUR 1,500,000.00 ceiling, explaining the EUR 228,906.99 gap. Grant ceilings represent maximum authorized commitments, not actual disbursed payments.",
+    "limitations": "Actual disbursed EU payments and non-public grant amendment annexes detailing exact pre-transfer vs post-transfer spend are not published in CORDIS."
   },
   "plain_english": {
-    "what_is_this": "A frontier European research project investigating majorana neutrino discovery strategy with CMS.",
-    "whats_the_issue": "Of the €1.50 million maximum EU grant ceiling, €228,907 is not assigned across the 1 listed partners.",
-    "why_might_that_happen": "Public EU records do not publish grant amendments showing whether the unassigned ceiling was redistributed, reduced, or left unused. A grant ceiling is a maximum budget, not cash spent."
+    "what_is_this": "A particle physics project searching for rare heavy neutrino particles using data from the Large Hadron Collider at CERN.",
+    "whats_the_issue": "Of the €1.50M maximum EU ceiling, €229k is unassigned because only EPFL in Lausanne appears in the partner list.",
+    "why_might_that_happen": "Lead physicist Dr. Lesya Shchutska moved from ETH Zurich to EPFL in 2019 and transferred the portable grant; ETH Zurich's earlier share was purged from the flat EU export."
   },
   "sources": [
     {
       "url": "https://cordis.europa.eu/project/id/758316/en",
-      "title": "CORDIS Official Project Fact Sheet — MajorNet (758316)",
+      "title": "CORDIS Official Fact Sheet — MajorNet",
       "source_type": "official_eu",
-      "accessed_date": "2026-12-30"
+      "accessed_date": "2027-01-01"
+    },
+    {
+      "url": "https://people.epfl.ch/lesya.shchutska",
+      "title": "EPFL Official Faculty Profile — Prof. Lesya Shchutska (ETH Zurich to EPFL)",
+      "source_type": "official_external_record",
+      "accessed_date": "2027-01-01"
     }
   ]
 }

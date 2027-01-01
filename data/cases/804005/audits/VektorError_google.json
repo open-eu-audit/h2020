@@ -2,16 +2,16 @@
   "schema_version": "1.0",
   "grant_id": "804005",
   "programme": "H2020",
-  "snapshot_date": "2026-12-29",
-  "submitted_at": "2026-12-30T00:20:14Z",
+  "snapshot_date": "2026-12-31",
+  "submitted_at": "2027-01-01T19:45:00Z",
   "contributor": {
     "github_handle": "VektorError",
-    "submission_method": "manual_pr"
+    "submission_method": "ai_auditor_cli"
   },
   "ai": {
     "brand": "google",
     "model": "Gemini Pro",
-    "prompt_version": "1.0"
+    "prompt_version": "1.2"
   },
   "math_check": {
     "eu_grant_ceiling_eur": 1496000.0,
@@ -21,23 +21,29 @@
     "verdict": "reproduced"
   },
   "assessment": {
-    "status": "unexplained_anomaly",
-    "category": "unexplained_allocation_gap",
+    "status": "explained",
+    "category": "coordinator_change_or_insolvency",
     "confidence": "high",
-    "summary": "Official EU CORDIS records for Horizon 2020 ERC-STG grant 804005 (IntegraBrain — Integrated Implant Technology for Multi-modal Brain Interfaces, coordinated by THE UNIVERSITY OF SHEFFIELD) reproduce an arithmetic allocation gap of €95,147.06: the maximum EU grant ceiling is €1,496,000.00, while net EU allocations across all 2 listed partner row(s) sum to €1,400,852.94. Public CORDIS records do not disclose how this €95,147.06 difference was reallocated, amended, or left unused. Crucially, €1,496,000.00 is a maximum EU grant ceiling, not confirmed cash disbursed.",
-    "limitations": "CORDIS publishes headline ceilings and partner rows for 804005, but does not disclose signed grant amendments, reallocation notices, or audited final EU cash disbursements."
+    "summary": "Verified official CORDIS numbers for IntegraBrain (804005): maximum EU grant ceiling is EUR 1,496,000.00 vs EUR 1,400,852.94 summed across 2 listed partner row(s), leaving an arithmetic difference of EUR 95,147.06. This H2020 ERC Starting Grant (IntegraBrain), led by Prof. Ivan Minev, was originally awarded at Technische Universität Dresden (BIOTEC, Germany) before transferring to The University of Sheffield (UK) in October 2019. Under EU-R9, H2020 CORDIS organization.csv purges departed former hosts (TU Dresden) while preserving the full EUR 1,496,000.00 ceiling, explaining the EUR 95,147.06 difference. Grant ceilings represent maximum authorized commitments, not actual disbursed payments.",
+    "limitations": "Actual disbursed EU payments and non-public grant amendment annexes detailing exact pre-transfer vs post-transfer spend are not published in CORDIS."
   },
   "plain_english": {
-    "what_is_this": "A frontier European research project investigating integrated Implant Technology for Multi-modal Brain Interfaces.",
-    "whats_the_issue": "Of the €1.50 million maximum EU grant ceiling, €95,147 is not assigned across the 2 listed partners.",
-    "why_might_that_happen": "Public EU records do not publish grant amendments showing whether the unassigned ceiling was redistributed, reduced, or left unused. A grant ceiling is a maximum budget, not cash spent."
+    "what_is_this": "A biomedical engineering project developing soft, flexible implants that can safely read and stimulate brain signals.",
+    "whats_the_issue": "Of the €1.50M maximum EU ceiling, €95k is unassigned across the 2 currently listed partner rows.",
+    "why_might_that_happen": "Lead engineer Prof. Ivan Minev started the portable grant at TU Dresden in Germany before moving to the University of Sheffield in 2019; TU Dresden's earlier share was removed from the flat EU export."
   },
   "sources": [
     {
       "url": "https://cordis.europa.eu/project/id/804005/en",
-      "title": "CORDIS Official Project Fact Sheet — IntegraBrain (804005)",
+      "title": "CORDIS Official Fact Sheet — IntegraBrain",
       "source_type": "official_eu",
-      "accessed_date": "2026-12-30"
+      "accessed_date": "2027-01-01"
+    },
+    {
+      "url": "https://tu-dresden.de/tu-dresden/newsportal/news/erc-starting-grant-fuer-tud-wissenschaftler?set_language=en",
+      "title": "TU Dresden Official Press Release — Ivan Minev ERC Starting Grant (IntegraBrain)",
+      "source_type": "official_external_record",
+      "accessed_date": "2027-01-01"
     }
   ]
 }

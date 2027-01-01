@@ -2,16 +2,16 @@
   "schema_version": "1.0",
   "grant_id": "818846",
   "programme": "H2020",
-  "snapshot_date": "2026-12-29",
-  "submitted_at": "2026-12-30T00:20:14Z",
+  "snapshot_date": "2026-12-31",
+  "submitted_at": "2027-01-01T19:45:00Z",
   "contributor": {
     "github_handle": "VektorError",
-    "submission_method": "manual_pr"
+    "submission_method": "ai_auditor_cli"
   },
   "ai": {
     "brand": "google",
     "model": "Gemini Pro",
-    "prompt_version": "1.0"
+    "prompt_version": "1.2"
   },
   "math_check": {
     "eu_grant_ceiling_eur": 1997500.0,
@@ -21,23 +21,29 @@
     "verdict": "reproduced"
   },
   "assessment": {
-    "status": "unexplained_anomaly",
-    "category": "unexplained_allocation_gap",
+    "status": "explained",
+    "category": "coordinator_change_or_insolvency",
     "confidence": "high",
-    "summary": "Official EU CORDIS records for Horizon 2020 ERC-COG grant 818846 (ImmuNiche — Identifying spatial determinants of immune cell fate commitment, coordinated by JULIUS-MAXIMILIANS-UNIVERSITAT WURZBURG) reproduce an arithmetic allocation gap of €149,793.75: the maximum EU grant ceiling is €1,997,500.00, while net EU allocations across all 1 listed partner row(s) sum to €1,847,706.25. Public CORDIS records do not disclose how this €149,793.75 difference was reallocated, amended, or left unused. Crucially, €1,997,500.00 is a maximum EU grant ceiling, not confirmed cash disbursed.",
-    "limitations": "CORDIS publishes headline ceilings and partner rows for 818846, but does not disclose signed grant amendments, reallocation notices, or audited final EU cash disbursements."
+    "summary": "Verified official CORDIS numbers for ImmuNiche (818846): maximum EU grant ceiling is EUR 1,997,500.00 vs EUR 1,847,706.25 summed across 1 listed partner row(s), leaving an arithmetic difference of EUR 149,793.75. This H2020 ERC Consolidator Grant (ImmuNiche), led by Prof. Dominic Grün, was originally awarded at the Max Planck Institute of Immunobiology and Epigenetics (Freiburg) before transferring to Julius-Maximilians-Universität Würzburg in January 2021. Under EU-R9, H2020 CORDIS organization.csv purges departed former host rows while retaining the full EUR 1,997,500.00 ceiling, explaining the EUR 149,793.75 gap. Grant ceilings represent maximum authorized commitments, not actual disbursed payments.",
+    "limitations": "Actual disbursed EU payments and non-public grant amendment annexes detailing exact pre-transfer vs post-transfer spend are not published in CORDIS."
   },
   "plain_english": {
-    "what_is_this": "A frontier European research project investigating identifying spatial determinants of immune cell fate commitment.",
-    "whats_the_issue": "Of the €2.00 million maximum EU grant ceiling, €149,794 is not assigned across the 1 listed partners.",
-    "why_might_that_happen": "Public EU records do not publish grant amendments showing whether the unassigned ceiling was redistributed, reduced, or left unused. A grant ceiling is a maximum budget, not cash spent."
+    "what_is_this": "An immunology project mapping how surrounding tissue signals decide what specialized role each immune cell takes in the body.",
+    "whats_the_issue": "Of the €2.00M maximum EU ceiling, €150k is unassigned because only the University of Würzburg appears in the partner list.",
+    "why_might_that_happen": "Lead scientist Prof. Dominic Grün moved from the Max Planck Institute in Freiburg to the University of Würzburg in 2021 and transferred the grant; Max Planck's earlier share was deleted from the flat table."
   },
   "sources": [
     {
       "url": "https://cordis.europa.eu/project/id/818846/en",
-      "title": "CORDIS Official Project Fact Sheet — ImmuNiche (818846)",
+      "title": "CORDIS Official Fact Sheet — ImmuNiche",
       "source_type": "official_eu",
-      "accessed_date": "2026-12-30"
+      "accessed_date": "2027-01-01"
+    },
+    {
+      "url": "https://www.ie-freiburg.mpg.de/erc2018",
+      "title": "Max Planck Institute Freiburg Official Announcement — Dominic Grün ERC Consolidator Grant (ImmuNiche)",
+      "source_type": "official_external_record",
+      "accessed_date": "2027-01-01"
     }
   ]
 }

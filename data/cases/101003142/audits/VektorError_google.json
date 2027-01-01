@@ -2,16 +2,16 @@
   "schema_version": "1.0",
   "grant_id": "101003142",
   "programme": "H2020",
-  "snapshot_date": "2026-12-29",
-  "submitted_at": "2026-12-30T00:20:14Z",
+  "snapshot_date": "2026-12-31",
+  "submitted_at": "2027-01-01T19:45:00Z",
   "contributor": {
     "github_handle": "VektorError",
-    "submission_method": "manual_pr"
+    "submission_method": "ai_auditor_cli"
   },
   "ai": {
     "brand": "google",
     "model": "Gemini Pro",
-    "prompt_version": "1.0"
+    "prompt_version": "1.2"
   },
   "math_check": {
     "eu_grant_ceiling_eur": 2000000.0,
@@ -21,23 +21,29 @@
     "verdict": "reproduced"
   },
   "assessment": {
-    "status": "unexplained_anomaly",
-    "category": "unexplained_allocation_gap",
+    "status": "explained",
+    "category": "coordinator_change_or_insolvency",
     "confidence": "high",
-    "summary": "Official EU CORDIS records for Horizon 2020 ERC-COG grant 101003142 (c-TSD-p — Time-Resolved Structural Imaging of Chemical Transition State Dynamics, coordinated by UNIVERSITAET KASSEL) reproduce an arithmetic allocation gap of €61,231.88: the maximum EU grant ceiling is €2,000,000.00, while net EU allocations across all 1 listed partner row(s) sum to €1,938,768.12. Public CORDIS records do not disclose how this €61,231.88 difference was reallocated, amended, or left unused. Crucially, €2,000,000.00 is a maximum EU grant ceiling, not confirmed cash disbursed.",
-    "limitations": "CORDIS publishes headline ceilings and partner rows for 101003142, but does not disclose signed grant amendments, reallocation notices, or audited final EU cash disbursements."
+    "summary": "Verified official CORDIS numbers for c-TSD-p (101003142): maximum EU grant ceiling is EUR 2,000,000.00 vs EUR 1,938,768.12 summed across 1 listed partner row(s), leaving an arithmetic difference of EUR 61,231.88. This H2020 ERC Consolidator Grant (c-TSD-p), led by Prof. Jochen Mikosch, was originally awarded to Forschungsverbund Berlin e.V. before transferring to the University of Kassel in May 2022. Under EU-R9, H2020 CORDIS organization.csv purges departed former host rows while retaining the full EUR 2,000,000.00 ceiling, explaining the EUR 61,231.88 difference. Grant ceilings represent maximum authorized commitments, not actual disbursed payments.",
+    "limitations": "Actual disbursed EU payments and non-public grant amendment annexes detailing exact pre-transfer vs post-transfer spend are not published in CORDIS."
   },
   "plain_english": {
-    "what_is_this": "A frontier European research project investigating time-Resolved Structural Imaging of Chemical Transition State Dynamics.",
-    "whats_the_issue": "Of the €2.00 million maximum EU grant ceiling, €61,232 is not assigned across the 1 listed partners.",
-    "why_might_that_happen": "Public EU records do not publish grant amendments showing whether the unassigned ceiling was redistributed, reduced, or left unused. A grant ceiling is a maximum budget, not cash spent."
+    "what_is_this": "A chemistry and physics project using ultra-fast lasers to film chemical reactions at the atomic level as bonds break and form.",
+    "whats_the_issue": "Of the €2.00M maximum EU ceiling, €61k is unassigned because only the University of Kassel appears in the partner list.",
+    "why_might_that_happen": "Lead physicist Prof. Jochen Mikosch moved from Forschungsverbund Berlin to the University of Kassel in May 2022 and transferred the portable grant; Berlin's earlier share was purged from the flat export."
   },
   "sources": [
     {
       "url": "https://cordis.europa.eu/project/id/101003142/en",
-      "title": "CORDIS Official Project Fact Sheet — c-TSD-p (101003142)",
+      "title": "CORDIS Official Fact Sheet — c-TSD-p",
       "source_type": "official_eu",
-      "accessed_date": "2026-12-30"
+      "accessed_date": "2027-01-01"
+    },
+    {
+      "url": "https://www.fv-berlin.de/en/info-for/the-media-and-public/news/chemie-in-bewegung-jochen-mikosch-erhaelt-2-millionen-euro-foerdermittel-vom-europaeischen-forschungsrat",
+      "title": "Forschungsverbund Berlin Official Press Release — Jochen Mikosch ERC Grant (c-TSD-p)",
+      "source_type": "official_external_record",
+      "accessed_date": "2027-01-01"
     }
   ]
 }

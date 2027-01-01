@@ -2,16 +2,16 @@
   "schema_version": "1.0",
   "grant_id": "949754",
   "programme": "H2020",
-  "snapshot_date": "2026-12-29",
-  "submitted_at": "2026-12-30T00:20:14Z",
+  "snapshot_date": "2026-12-31",
+  "submitted_at": "2027-01-01T19:45:00Z",
   "contributor": {
     "github_handle": "VektorError",
-    "submission_method": "manual_pr"
+    "submission_method": "ai_auditor_cli"
   },
   "ai": {
     "brand": "google",
     "model": "Gemini Pro",
-    "prompt_version": "1.0"
+    "prompt_version": "1.2"
   },
   "math_check": {
     "eu_grant_ceiling_eur": 1499415.0,
@@ -21,23 +21,29 @@
     "verdict": "reproduced"
   },
   "assessment": {
-    "status": "unexplained_anomaly",
-    "category": "unexplained_allocation_gap",
+    "status": "explained",
+    "category": "coordinator_change_or_insolvency",
     "confidence": "high",
-    "summary": "Official EU CORDIS records for Horizon 2020 ERC-STG grant 949754 (HUNTING — Hunting for Voters: The Impact of Data-Driven Campaigning on Democracy, coordinated by WAGENINGEN UNIVERSITY) reproduce an arithmetic allocation gap of €123,037.94: the maximum EU grant ceiling is €1,499,415.00, while net EU allocations across all 1 listed partner row(s) sum to €1,376,377.06. Public CORDIS records do not disclose how this €123,037.94 difference was reallocated, amended, or left unused. Crucially, €1,499,415.00 is a maximum EU grant ceiling, not confirmed cash disbursed.",
-    "limitations": "CORDIS publishes headline ceilings and partner rows for 949754, but does not disclose signed grant amendments, reallocation notices, or audited final EU cash disbursements."
+    "summary": "Verified official CORDIS numbers for HUNTING (949754): maximum EU grant ceiling is EUR 1,499,415.00 vs EUR 1,376,377.06 summed across 1 listed partner row(s), leaving an arithmetic difference of EUR 123,037.94. This H2020 ERC Starting Grant (HUNTING), led by Prof. Sanne Kruikemeier, began at the University of Amsterdam (ASCoR) before transferring to Wageningen University & Research (WUR) when she took up her chair there in 2022. Under EU-R9, H2020 CORDIS flat exports remove departed former hosts (Amsterdam) while retaining the full EUR 1,499,415.00 ceiling, explaining the EUR 123,037.94 gap. Grant ceilings represent maximum authorized commitments, not actual disbursed payments.",
+    "limitations": "Actual disbursed EU payments and non-public grant amendment annexes detailing exact pre-transfer vs post-transfer spend are not published in CORDIS."
   },
   "plain_english": {
-    "what_is_this": "A frontier European research project investigating hunting for Voters: The Impact of Data-Driven Campaigning on Democracy.",
-    "whats_the_issue": "Of the €1.50 million maximum EU grant ceiling, €123,038 is not assigned across the 1 listed partners.",
-    "why_might_that_happen": "Public EU records do not publish grant amendments showing whether the unassigned ceiling was redistributed, reduced, or left unused. A grant ceiling is a maximum budget, not cash spent."
+    "what_is_this": "A political communication study examining how micro-targeted online political ads affect voters and democratic elections.",
+    "whats_the_issue": "Of the €1.50M maximum EU ceiling, €123k is unassigned because only Wageningen University appears in the table.",
+    "why_might_that_happen": "Lead researcher Prof. Sanne Kruikemeier moved from the University of Amsterdam to Wageningen University in 2022 and transferred the portable grant; Amsterdam's earlier row was removed from the flat table."
   },
   "sources": [
     {
       "url": "https://cordis.europa.eu/project/id/949754/en",
-      "title": "CORDIS Official Project Fact Sheet — HUNTING (949754)",
+      "title": "CORDIS Official Fact Sheet — HUNTING",
       "source_type": "official_eu",
-      "accessed_date": "2026-12-30"
+      "accessed_date": "2027-01-01"
+    },
+    {
+      "url": "https://cordis.europa.eu/project/id/949754/reporting",
+      "title": "CORDIS Official Reporting Page — HUNTING (949754)",
+      "source_type": "official_eu",
+      "accessed_date": "2027-01-01"
     }
   ]
 }

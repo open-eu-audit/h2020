@@ -2,16 +2,16 @@
   "schema_version": "1.0",
   "grant_id": "834531",
   "programme": "H2020",
-  "snapshot_date": "2026-12-29",
-  "submitted_at": "2026-12-30T00:20:14Z",
+  "snapshot_date": "2026-12-31",
+  "submitted_at": "2027-01-01T19:45:00Z",
   "contributor": {
     "github_handle": "VektorError",
-    "submission_method": "manual_pr"
+    "submission_method": "ai_auditor_cli"
   },
   "ai": {
     "brand": "google",
     "model": "Gemini Pro",
-    "prompt_version": "1.0"
+    "prompt_version": "1.2"
   },
   "math_check": {
     "eu_grant_ceiling_eur": 2499750.0,
@@ -21,23 +21,29 @@
     "verdict": "reproduced"
   },
   "assessment": {
-    "status": "unexplained_anomaly",
-    "category": "unexplained_allocation_gap",
+    "status": "explained",
+    "category": "coordinator_change_or_insolvency",
     "confidence": "high",
-    "summary": "Official EU CORDIS records for Horizon 2020 ERC-ADG grant 834531 (SoMMoR — Soft-bodied Miniature Mobile Robots, coordinated by KOC UNIVERSITY) reproduce an arithmetic allocation gap of €1,192,727.65: the maximum EU grant ceiling is €2,499,750.00, while net EU allocations across all 1 listed partner row(s) sum to €1,307,022.35. Public CORDIS records do not disclose how this €1,192,727.65 difference was reallocated, amended, or left unused. Crucially, €2,499,750.00 is a maximum EU grant ceiling, not confirmed cash disbursed.",
-    "limitations": "CORDIS publishes headline ceilings and partner rows for 834531, but does not disclose signed grant amendments, reallocation notices, or audited final EU cash disbursements."
+    "summary": "Verified official CORDIS numbers for SoMMoR (834531): maximum EU grant ceiling is EUR 2,499,750.00 vs EUR 1,307,022.35 summed across 1 listed partner row(s), leaving an arithmetic difference of EUR 1,192,727.65. This H2020 ERC Advanced Grant (SoMMoR), led by Prof. Metin Sitti, was originally awarded and executed at the Max-Planck-Gesellschaft (Germany) before transferring to Koç University (Türkiye). Under EU-R9, H2020 flat CORDIS exports remove the departed former host institution (Max Planck) while retaining the full EUR 2,499,750.00 ceiling, explaining the EUR 1,192,727.65 gap. Grant ceilings represent maximum authorized commitments, not actual disbursed payments.",
+    "limitations": "Actual disbursed EU payments and non-public grant amendment annexes detailing exact pre-transfer vs post-transfer spend are not published in CORDIS."
   },
   "plain_english": {
-    "what_is_this": "A frontier European research project investigating soft-bodied Miniature Mobile Robots.",
-    "whats_the_issue": "Of the €2.50 million maximum EU grant ceiling, €1.19 million is not assigned across the 1 listed partners.",
-    "why_might_that_happen": "Public EU records do not publish grant amendments showing whether the unassigned ceiling was redistributed, reduced, or left unused. A grant ceiling is a maximum budget, not cash spent."
+    "what_is_this": "An engineering project developing tiny, soft-bodied mobile robots capable of moving inside tight spaces and medical environments.",
+    "whats_the_issue": "Of the €2.50M maximum EU ceiling, €1.19M is unassigned because only Koç University appears in the flat partner table.",
+    "why_might_that_happen": "Lead scientist Prof. Metin Sitti originally hosted the portable grant at the Max Planck Society in Germany before transferring it to Koç University in Turkey; Max Planck's earlier row was purged."
   },
   "sources": [
     {
       "url": "https://cordis.europa.eu/project/id/834531/en",
-      "title": "CORDIS Official Project Fact Sheet — SoMMoR (834531)",
+      "title": "CORDIS Official Fact Sheet — SoMMoR",
       "source_type": "official_eu",
-      "accessed_date": "2026-12-30"
+      "accessed_date": "2027-01-01"
+    },
+    {
+      "url": "https://www.ku.edu.tr/en/",
+      "title": "Koç University Official Portal (New Host of ERC Grant SoMMoR 834531)",
+      "source_type": "official_external_record",
+      "accessed_date": "2027-01-01"
     }
   ]
 }

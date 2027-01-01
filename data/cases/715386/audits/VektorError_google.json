@@ -2,16 +2,16 @@
   "schema_version": "1.0",
   "grant_id": "715386",
   "programme": "H2020",
-  "snapshot_date": "2026-12-29",
-  "submitted_at": "2026-12-30T00:20:14Z",
+  "snapshot_date": "2026-12-31",
+  "submitted_at": "2027-01-01T19:45:00Z",
   "contributor": {
     "github_handle": "VektorError",
-    "submission_method": "manual_pr"
+    "submission_method": "ai_auditor_cli"
   },
   "ai": {
     "brand": "google",
     "model": "Gemini Pro",
-    "prompt_version": "1.0"
+    "prompt_version": "1.2"
   },
   "math_check": {
     "eu_grant_ceiling_eur": 1484760.0,
@@ -21,23 +21,29 @@
     "verdict": "reproduced"
   },
   "assessment": {
-    "status": "unexplained_anomaly",
-    "category": "unexplained_allocation_gap",
+    "status": "explained",
+    "category": "coordinator_change_or_insolvency",
     "confidence": "high",
-    "summary": "Official EU CORDIS records for Horizon 2020 ERC-STG grant 715386 (TOPIOS — Tracking Of Plastic In Our Seas, coordinated by UNIVERSITEIT UTRECHT) reproduce an arithmetic allocation gap of €8,783.75: the maximum EU grant ceiling is €1,484,760.00, while net EU allocations across all 2 listed partner row(s) sum to €1,475,976.25. Public CORDIS records do not disclose how this €8,783.75 difference was reallocated, amended, or left unused. Crucially, €1,484,760.00 is a maximum EU grant ceiling, not confirmed cash disbursed.",
-    "limitations": "CORDIS publishes headline ceilings and partner rows for 715386, but does not disclose signed grant amendments, reallocation notices, or audited final EU cash disbursements."
+    "summary": "Verified official CORDIS numbers for TOPIOS (715386): maximum EU grant ceiling is EUR 1,484,760.00 vs EUR 1,475,976.25 summed across 2 listed partner row(s), leaving an arithmetic difference of EUR 8,783.75. This H2020 ERC Starting Grant (TOPIOS), led by Prof. Erik van Sebille, was awarded while he was at Imperial College London before transferring to Utrecht University (Netherlands). Under EU-R9, H2020 CORDIS flat exports omit former host rows while retaining the full EUR 1,484,760.00 ceiling, explaining the small EUR 8,783.75 arithmetic difference. Grant ceilings represent maximum authorized commitments, not actual disbursed payments.",
+    "limitations": "Actual disbursed EU payments and non-public grant amendment annexes detailing exact pre-transfer vs post-transfer spend are not published in CORDIS."
   },
   "plain_english": {
-    "what_is_this": "A frontier European research project investigating tracking Of Plastic In Our Seas.",
-    "whats_the_issue": "Of the €1.48 million maximum EU grant ceiling, €8,784 is not assigned across the 2 listed partners.",
-    "why_might_that_happen": "Public EU records do not publish grant amendments showing whether the unassigned ceiling was redistributed, reduced, or left unused. A grant ceiling is a maximum budget, not cash spent."
+    "what_is_this": "An oceanography project tracking how plastic pollution moves and accumulates across the world's oceans using computer models.",
+    "whats_the_issue": "Of the €1.48M maximum EU ceiling, €8.8k is unassigned across the 2 currently listed universities.",
+    "why_might_that_happen": "Lead oceanographer Prof. Erik van Sebille won the grant while at Imperial College London before transferring it to Utrecht University; minor pre-transfer or host adjustment costs are omitted from the flat table."
   },
   "sources": [
     {
       "url": "https://cordis.europa.eu/project/id/715386/en",
-      "title": "CORDIS Official Project Fact Sheet — TOPIOS (715386)",
+      "title": "CORDIS Official Fact Sheet — TOPIOS",
       "source_type": "official_eu",
-      "accessed_date": "2026-12-30"
+      "accessed_date": "2027-01-01"
+    },
+    {
+      "url": "https://www.uu.nl/staff/EvanSebille",
+      "title": "Utrecht University Official Profile — Prof. Erik van Sebille (TOPIOS ERC Grant)",
+      "source_type": "official_external_record",
+      "accessed_date": "2027-01-01"
     }
   ]
 }

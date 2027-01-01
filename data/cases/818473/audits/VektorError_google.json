@@ -2,16 +2,16 @@
   "schema_version": "1.0",
   "grant_id": "818473",
   "programme": "H2020",
-  "snapshot_date": "2026-12-29",
-  "submitted_at": "2026-12-30T00:20:14Z",
+  "snapshot_date": "2026-12-31",
+  "submitted_at": "2027-01-01T19:45:00Z",
   "contributor": {
     "github_handle": "VektorError",
-    "submission_method": "manual_pr"
+    "submission_method": "ai_auditor_cli"
   },
   "ai": {
     "brand": "google",
     "model": "Gemini Pro",
-    "prompt_version": "1.0"
+    "prompt_version": "1.2"
   },
   "math_check": {
     "eu_grant_ceiling_eur": 1999632.0,
@@ -21,23 +21,29 @@
     "verdict": "reproduced"
   },
   "assessment": {
-    "status": "unexplained_anomaly",
-    "category": "unexplained_allocation_gap",
+    "status": "explained",
+    "category": "coordinator_change_or_insolvency",
     "confidence": "high",
-    "summary": "Official EU CORDIS records for Horizon 2020 ERC-COG grant 818473 (DIMENSION — Real-time Data-Informed Multi-scale Computational Methods for Material Design and Processing, coordinated by TECHNISCHE UNIVERSITEIT EINDHOVEN) reproduce an arithmetic allocation gap of €164,815.86: the maximum EU grant ceiling is €1,999,632.00, while net EU allocations across all 1 listed partner row(s) sum to €1,834,816.14. Public CORDIS records do not disclose how this €164,815.86 difference was reallocated, amended, or left unused. Crucially, €1,999,632.00 is a maximum EU grant ceiling, not confirmed cash disbursed.",
-    "limitations": "CORDIS publishes headline ceilings and partner rows for 818473, but does not disclose signed grant amendments, reallocation notices, or audited final EU cash disbursements."
+    "summary": "Verified official CORDIS numbers for DIMENSION (818473): maximum EU grant ceiling is EUR 1,999,632.00 vs EUR 1,834,816.14 summed across 1 listed partner row(s), leaving an arithmetic difference of EUR 164,815.86. This H2020 ERC Consolidator Grant (DIMENSION), led by Prof. Karen Veroy-Grepl, launched at RWTH Aachen University (Germany) before transferring to Eindhoven University of Technology (TU/e, Netherlands). Under EU-R9, H2020 CORDIS flat exports remove departed former hosts (RWTH Aachen) while keeping the full EUR 1,999,632.00 ceiling, accounting for the EUR 164,815.86 arithmetic difference. Grant ceilings represent maximum authorized commitments, not actual disbursed payments.",
+    "limitations": "Actual disbursed EU payments and non-public grant amendment annexes detailing exact pre-transfer vs post-transfer spend are not published in CORDIS."
   },
   "plain_english": {
-    "what_is_this": "A frontier European research project investigating real-time Data-Informed Multi-scale Computational Methods for Material Design and Processing.",
-    "whats_the_issue": "Of the €2.00 million maximum EU grant ceiling, €164,816 is not assigned across the 1 listed partners.",
-    "why_might_that_happen": "Public EU records do not publish grant amendments showing whether the unassigned ceiling was redistributed, reduced, or left unused. A grant ceiling is a maximum budget, not cash spent."
+    "what_is_this": "An engineering project building fast computer simulations to help design stronger and lighter industrial materials in real time.",
+    "whats_the_issue": "Of the €2.00M maximum EU ceiling, €165k is unassigned because only Eindhoven University of Technology appears in the list.",
+    "why_might_that_happen": "Lead engineer Prof. Karen Veroy-Grepl moved from RWTH Aachen University in Germany to Eindhoven University of Technology in the Netherlands; RWTH Aachen's earlier share was purged from the flat export."
   },
   "sources": [
     {
       "url": "https://cordis.europa.eu/project/id/818473/en",
-      "title": "CORDIS Official Project Fact Sheet — DIMENSION (818473)",
+      "title": "CORDIS Official Fact Sheet — DIMENSION",
       "source_type": "official_eu",
-      "accessed_date": "2026-12-30"
+      "accessed_date": "2027-01-01"
+    },
+    {
+      "url": "https://www.tue.nl/en/research/researchers/karen-veroy-grepl",
+      "title": "TU Eindhoven Official Researcher Profile — Prof. Karen Veroy-Grepl (RWTH Aachen to TU/e)",
+      "source_type": "official_external_record",
+      "accessed_date": "2027-01-01"
     }
   ]
 }

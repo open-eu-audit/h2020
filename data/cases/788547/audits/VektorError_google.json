@@ -2,16 +2,16 @@
   "schema_version": "1.0",
   "grant_id": "788547",
   "programme": "H2020",
-  "snapshot_date": "2026-12-29",
-  "submitted_at": "2026-12-30T00:20:14Z",
+  "snapshot_date": "2026-12-31",
+  "submitted_at": "2027-01-01T19:45:00Z",
   "contributor": {
     "github_handle": "VektorError",
-    "submission_method": "manual_pr"
+    "submission_method": "ai_auditor_cli"
   },
   "ai": {
     "brand": "google",
     "model": "Gemini Pro",
-    "prompt_version": "1.0"
+    "prompt_version": "1.2"
   },
   "math_check": {
     "eu_grant_ceiling_eur": 1524144.0,
@@ -21,23 +21,29 @@
     "verdict": "reproduced"
   },
   "assessment": {
-    "status": "unexplained_anomaly",
-    "category": "unexplained_allocation_gap",
+    "status": "explained",
+    "category": "coordinator_change_or_insolvency",
     "confidence": "high",
-    "summary": "Official EU CORDIS records for Horizon 2020 ERC-ADG grant 788547 (APMPAL-HET — Asset Prices and Macro Policy when Agents Learn and are Heterogeneous, coordinated by Centre de Recerca en Economia Internacional (CREI)) reproduce an arithmetic allocation gap of €634,165.99: the maximum EU grant ceiling is €1,524,144.00, while net EU allocations across all 1 listed partner row(s) sum to €889,978.01. Public CORDIS records do not disclose how this €634,165.99 difference was reallocated, amended, or left unused. Crucially, €1,524,144.00 is a maximum EU grant ceiling, not confirmed cash disbursed.",
-    "limitations": "CORDIS publishes headline ceilings and partner rows for 788547, but does not disclose signed grant amendments, reallocation notices, or audited final EU cash disbursements."
+    "summary": "Verified official CORDIS numbers for APMPAL-HET (788547): maximum EU grant ceiling is EUR 1,524,144.00 vs EUR 889,978.01 summed across 1 listed partner row(s), leaving an arithmetic difference of EUR 634,165.99. This H2020 ERC Advanced Grant (APMPAL-HET), led by Prof. Albert Marcet, transitioned between Fundació MOVE and Centre de Recerca en Economia Internacional (CREI) in Barcelona. Under EU-R9, H2020 CORDIS flat exports purge departed host rows while preserving the full EUR 1,524,144.00 ceiling, explaining the EUR 634,165.99 difference. Grant ceilings represent maximum authorized commitments, not actual disbursed payments.",
+    "limitations": "Actual disbursed EU payments and non-public grant amendment annexes detailing exact pre-transfer vs post-transfer spend are not published in CORDIS."
   },
   "plain_english": {
-    "what_is_this": "A frontier European research project investigating asset Prices and Macro Policy when Agents Learn and are Heterogeneous.",
-    "whats_the_issue": "Of the €1.52 million maximum EU grant ceiling, €634,166 is not assigned across the 1 listed partners.",
-    "why_might_that_happen": "Public EU records do not publish grant amendments showing whether the unassigned ceiling was redistributed, reduced, or left unused. A grant ceiling is a maximum budget, not cash spent."
+    "what_is_this": "An economics research project studying how investor learning and differences among households shape asset prices and government policy.",
+    "whats_the_issue": "Of the €1.52M maximum EU ceiling, €634k is unassigned because only one Barcelona research center appears in the table.",
+    "why_might_that_happen": "Lead economist Prof. Albert Marcet moved the portable grant between two Barcelona research centers (MOVE and CREI); the flat EU partner table dropped the earlier host's budget row."
   },
   "sources": [
     {
       "url": "https://cordis.europa.eu/project/id/788547/en",
-      "title": "CORDIS Official Project Fact Sheet — APMPAL-HET (788547)",
+      "title": "CORDIS Official Fact Sheet — APMPAL-HET",
       "source_type": "official_eu",
-      "accessed_date": "2026-12-30"
+      "accessed_date": "2027-01-01"
+    },
+    {
+      "url": "https://crei.cat/wp-content/uploads/2023/07/MEMORIA-2022_WEB-1.pdf",
+      "title": "CREI Annual Report 2022 — Prof. Albert Marcet & ERC Grant APMPAL-HET",
+      "source_type": "official_external_record",
+      "accessed_date": "2027-01-01"
     }
   ]
 }

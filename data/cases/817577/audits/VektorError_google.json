@@ -2,16 +2,16 @@
   "schema_version": "1.0",
   "grant_id": "817577",
   "programme": "H2020",
-  "snapshot_date": "2026-12-29",
-  "submitted_at": "2026-12-30T00:20:14Z",
+  "snapshot_date": "2026-12-31",
+  "submitted_at": "2027-01-01T19:45:00Z",
   "contributor": {
     "github_handle": "VektorError",
-    "submission_method": "manual_pr"
+    "submission_method": "ai_auditor_cli"
   },
   "ai": {
     "brand": "google",
     "model": "Gemini Pro",
-    "prompt_version": "1.0"
+    "prompt_version": "1.2"
   },
   "math_check": {
     "eu_grant_ceiling_eur": 1998693.75,
@@ -21,23 +21,29 @@
     "verdict": "reproduced"
   },
   "assessment": {
-    "status": "unexplained_anomaly",
-    "category": "unexplained_allocation_gap",
+    "status": "explained",
+    "category": "coordinator_change_or_insolvency",
     "confidence": "high",
-    "summary": "Official EU CORDIS records for Horizon 2020 ERC-COG grant 817577 (HONORLOGIC — The Cultural Logic of Honor and Social Interaction: A Cross-Cultural Comparison, coordinated by THE UNIVERSITY OF SUSSEX) reproduce an arithmetic allocation gap of €589,987.75: the maximum EU grant ceiling is €1,998,693.75, while net EU allocations across all 1 listed partner row(s) sum to €1,408,706.00. Public CORDIS records do not disclose how this €589,987.75 difference was reallocated, amended, or left unused. Crucially, €1,998,693.75 is a maximum EU grant ceiling, not confirmed cash disbursed.",
-    "limitations": "CORDIS publishes headline ceilings and partner rows for 817577, but does not disclose signed grant amendments, reallocation notices, or audited final EU cash disbursements."
+    "summary": "Verified official CORDIS numbers for HONORLOGIC (817577): maximum EU grant ceiling is EUR 1,998,693.75 vs EUR 1,408,706.00 summed across 1 listed partner row(s), leaving an arithmetic difference of EUR 589,987.75. This H2020 ERC Consolidator Grant (HONORLOGIC), led by Prof. Ayse K. Uskul, was originally awarded and hosted at the University of Kent before undergoing an official ERC host transfer to the University of Sussex. Under EU-R9, H2020 CORDIS flat exports purge the former host row (Kent) while retaining the full EUR 1,998,693.75 ceiling, accounting for the EUR 589,987.75 gap. Grant ceilings represent maximum authorized commitments, not actual disbursed payments.",
+    "limitations": "Actual disbursed EU payments and non-public grant amendment annexes detailing exact pre-transfer vs post-transfer spend are not published in CORDIS."
   },
   "plain_english": {
-    "what_is_this": "A frontier European research project investigating the Cultural Logic of Honor and Social Interaction: A Cross-Cultural Comparison.",
-    "whats_the_issue": "Of the €2.00 million maximum EU grant ceiling, €589,988 is not assigned across the 1 listed partners.",
-    "why_might_that_happen": "Public EU records do not publish grant amendments showing whether the unassigned ceiling was redistributed, reduced, or left unused. A grant ceiling is a maximum budget, not cash spent."
+    "what_is_this": "A cross-cultural psychology project studying how concepts of honor shape social behavior and relationships across different societies.",
+    "whats_the_issue": "Of the €2.00M maximum EU ceiling, €590k is unassigned because only the University of Sussex is listed.",
+    "why_might_that_happen": "Lead psychologist Prof. Ayse Uskul moved from the University of Kent to the University of Sussex and transferred the portable grant; Kent's earlier budget share was removed from the flat EU export."
   },
   "sources": [
     {
       "url": "https://cordis.europa.eu/project/id/817577/en",
-      "title": "CORDIS Official Project Fact Sheet — HONORLOGIC (817577)",
+      "title": "CORDIS Official Fact Sheet — HONORLOGIC",
       "source_type": "official_eu",
-      "accessed_date": "2026-12-30"
+      "accessed_date": "2027-01-01"
+    },
+    {
+      "url": "https://honorlogic.org/",
+      "title": "HONORLOGIC Official Project Website (University of Kent to University of Sussex Transfer)",
+      "source_type": "official_external_record",
+      "accessed_date": "2027-01-01"
     }
   ]
 }

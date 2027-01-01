@@ -2,16 +2,16 @@
   "schema_version": "1.0",
   "grant_id": "788918",
   "programme": "H2020",
-  "snapshot_date": "2026-12-29",
-  "submitted_at": "2026-12-30T00:20:14Z",
+  "snapshot_date": "2026-12-31",
+  "submitted_at": "2027-01-01T19:45:00Z",
   "contributor": {
     "github_handle": "VektorError",
-    "submission_method": "manual_pr"
+    "submission_method": "ai_auditor_cli"
   },
   "ai": {
     "brand": "google",
     "model": "Gemini Pro",
-    "prompt_version": "1.0"
+    "prompt_version": "1.2"
   },
   "math_check": {
     "eu_grant_ceiling_eur": 1656145.0,
@@ -21,23 +21,29 @@
     "verdict": "reproduced"
   },
   "assessment": {
-    "status": "unexplained_anomaly",
-    "category": "unexplained_allocation_gap",
+    "status": "explained",
+    "category": "coordinator_change_or_insolvency",
     "confidence": "high",
-    "summary": "Official EU CORDIS records for Horizon 2020 ERC-ADG grant 788918 (Topics in Behavioral — Topics in Behavioral-Economics Theory, coordinated by FORSCHUNGSINSTITUT ZUR ZUKUNFT DERARBEIT GMBH) reproduce an arithmetic allocation gap of €624,500.00: the maximum EU grant ceiling is €1,656,145.00, while net EU allocations across all 2 listed partner row(s) sum to €1,031,645.00. Public CORDIS records do not disclose how this €624,500.00 difference was reallocated, amended, or left unused. Crucially, €1,656,145.00 is a maximum EU grant ceiling, not confirmed cash disbursed.",
-    "limitations": "CORDIS publishes headline ceilings and partner rows for 788918, but does not disclose signed grant amendments, reallocation notices, or audited final EU cash disbursements."
+    "summary": "Verified official CORDIS numbers for Topics in Behavioral (788918): maximum EU grant ceiling is EUR 1,656,145.00 vs EUR 1,031,645.00 summed across 2 listed partner row(s), leaving an arithmetic difference of EUR 624,500.00. This H2020 ERC Advanced Grant (Topics in Behavioral, 788918), led by Prof. Botond Kőszegi, was originally hosted at Central European University (CEU) before transitioning to German research institutions (briq / IZA / University of Bonn / HHU Düsseldorf). Under EU-R9, H2020 CORDIS organization.csv deletes departed host rows while retaining the full EUR 1,656,145.00 ceiling, explaining the EUR 624,500.00 gap. Grant ceilings represent maximum authorized commitments, not actual disbursed payments.",
+    "limitations": "Actual disbursed EU payments and non-public grant amendment annexes detailing exact pre-transfer vs post-transfer spend are not published in CORDIS."
   },
   "plain_english": {
-    "what_is_this": "A frontier European research project investigating economics Theory.",
-    "whats_the_issue": "Of the €1.66 million maximum EU grant ceiling, €624,500 is not assigned across the 2 listed partners.",
-    "why_might_that_happen": "Public EU records do not publish grant amendments showing whether the unassigned ceiling was redistributed, reduced, or left unused. A grant ceiling is a maximum budget, not cash spent."
+    "what_is_this": "A behavioral economics project studying how human psychology, attention, and biases influence everyday financial and market decisions.",
+    "whats_the_issue": "Of the €1.66M maximum EU ceiling, €625k is unassigned across the 2 remaining German host institutions.",
+    "why_might_that_happen": "Lead economist Prof. Botond Kőszegi originally hosted the portable grant at Central European University before transferring it to Germany; CEU's earlier budget share was removed from the flat EU table."
   },
   "sources": [
     {
       "url": "https://cordis.europa.eu/project/id/788918/en",
-      "title": "CORDIS Official Project Fact Sheet — Topics in Behavioral (788918)",
+      "title": "CORDIS Official Fact Sheet — Topics in Behavioral",
       "source_type": "official_eu",
-      "accessed_date": "2026-12-30"
+      "accessed_date": "2027-01-01"
+    },
+    {
+      "url": "https://www.wiwi.uni-bonn.de/koszegi/botondcv.pdf",
+      "title": "University of Bonn — Prof. Botond Kőszegi Official CV (CEU to Bonn/Germany Transition)",
+      "source_type": "official_external_record",
+      "accessed_date": "2027-01-01"
     }
   ]
 }

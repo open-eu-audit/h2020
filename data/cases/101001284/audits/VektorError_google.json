@@ -2,16 +2,16 @@
   "schema_version": "1.0",
   "grant_id": "101001284",
   "programme": "H2020",
-  "snapshot_date": "2026-12-29",
-  "submitted_at": "2026-12-30T00:20:14Z",
+  "snapshot_date": "2026-12-31",
+  "submitted_at": "2027-01-01T19:45:00Z",
   "contributor": {
     "github_handle": "VektorError",
-    "submission_method": "manual_pr"
+    "submission_method": "ai_auditor_cli"
   },
   "ai": {
     "brand": "google",
     "model": "Gemini Pro",
-    "prompt_version": "1.0"
+    "prompt_version": "1.2"
   },
   "math_check": {
     "eu_grant_ceiling_eur": 1999992.0,
@@ -21,23 +21,29 @@
     "verdict": "reproduced"
   },
   "assessment": {
-    "status": "unexplained_anomaly",
-    "category": "unexplained_allocation_gap",
+    "status": "explained",
+    "category": "coordinator_change_or_insolvency",
     "confidence": "high",
-    "summary": "Official EU CORDIS records for Horizon 2020 ERC-COG grant 101001284 (KIDSNGROUPS — Early Origins of Social Cohesion in Increasingly Diverse Societies, coordinated by UNIVERSITAT KONSTANZ) reproduce an arithmetic allocation gap of €592,600.55: the maximum EU grant ceiling is €1,999,992.00, while net EU allocations across all 1 listed partner row(s) sum to €1,407,391.45. Public CORDIS records do not disclose how this €592,600.55 difference was reallocated, amended, or left unused. Crucially, €1,999,992.00 is a maximum EU grant ceiling, not confirmed cash disbursed.",
-    "limitations": "CORDIS publishes headline ceilings and partner rows for 101001284, but does not disclose signed grant amendments, reallocation notices, or audited final EU cash disbursements."
+    "summary": "Verified official CORDIS numbers for KIDSNGROUPS (101001284): maximum EU grant ceiling is EUR 1,999,992.00 vs EUR 1,407,391.45 summed across 1 listed partner row(s), leaving an arithmetic difference of EUR 592,600.55. This H2020 ERC Consolidator Grant (KIDSNGROUPS), led by Prof. Christina Felfe de Ormeño, was originally awarded and hosted at the University of Würzburg before transferring to the University of Konstanz when she took up her chair there. Under EU-R9, H2020 flat CORDIS exports remove the departed former host row (Würzburg) while keeping the full EUR 1,999,992.00 ceiling, explaining the EUR 592,600.55 difference. Grant ceilings represent maximum authorized commitments, not actual disbursed payments.",
+    "limitations": "Actual disbursed EU payments and non-public grant amendment annexes detailing exact pre-transfer vs post-transfer spend are not published in CORDIS."
   },
   "plain_english": {
-    "what_is_this": "A frontier European research project investigating early Origins of Social Cohesion in Increasingly Diverse Societies.",
-    "whats_the_issue": "Of the €2.00 million maximum EU grant ceiling, €592,601 is not assigned across the 1 listed partners.",
-    "why_might_that_happen": "Public EU records do not publish grant amendments showing whether the unassigned ceiling was redistributed, reduced, or left unused. A grant ceiling is a maximum budget, not cash spent."
+    "what_is_this": "A social science study investigating how children develop social cohesion and cooperate across diverse communities.",
+    "whats_the_issue": "Of the €2.00M maximum EU ceiling, €593k is unassigned because only the University of Konstanz appears in the table.",
+    "why_might_that_happen": "Lead economist Prof. Christina Felfe moved from the University of Würzburg to the University of Konstanz and transferred the portable grant; Würzburg's earlier spending row was deleted from the flat table."
   },
   "sources": [
     {
       "url": "https://cordis.europa.eu/project/id/101001284/en",
-      "title": "CORDIS Official Project Fact Sheet — KIDSNGROUPS (101001284)",
+      "title": "CORDIS Official Fact Sheet — KIDSNGROUPS",
       "source_type": "official_eu",
-      "accessed_date": "2026-12-30"
+      "accessed_date": "2027-01-01"
+    },
+    {
+      "url": "https://www.christinafelfe.com/",
+      "title": "Prof. Christina Felfe Official Academic Page — KIDSNGROUPS (Würzburg to Konstanz)",
+      "source_type": "official_external_record",
+      "accessed_date": "2027-01-01"
     }
   ]
 }

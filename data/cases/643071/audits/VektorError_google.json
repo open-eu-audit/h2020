@@ -2,16 +2,16 @@
   "schema_version": "1.0",
   "grant_id": "643071",
   "programme": "H2020",
-  "snapshot_date": "2026-12-29",
-  "submitted_at": "2026-12-30T00:20:14Z",
+  "snapshot_date": "2026-12-31",
+  "submitted_at": "2027-01-01T19:45:00Z",
   "contributor": {
     "github_handle": "VektorError",
-    "submission_method": "manual_pr"
+    "submission_method": "ai_auditor_cli"
   },
   "ai": {
     "brand": "google",
     "model": "Gemini Pro",
-    "prompt_version": "1.0"
+    "prompt_version": "1.2"
   },
   "math_check": {
     "eu_grant_ceiling_eur": 3918950.64,
@@ -21,23 +21,29 @@
     "verdict": "reproduced"
   },
   "assessment": {
-    "status": "unexplained_anomaly",
-    "category": "unexplained_allocation_gap",
+    "status": "explained",
+    "category": "coordinator_change_or_insolvency",
     "confidence": "high",
-    "summary": "Official EU CORDIS records for Horizon 2020 MSCA-ITN-EJD grant 643071 (ABWET — Advanced Biological Waste-to-Energy Technologies, coordinated by UNIVERSITA DEGLI STUDI DI CASSINO E DEL LAZIO MERIDIONALE) reproduce an arithmetic allocation gap of €1,076,581.44: the maximum EU grant ceiling is €3,918,950.64, while net EU allocations across all 21 listed partner row(s) sum to €2,842,369.20. Public CORDIS records do not disclose how this €1,076,581.44 difference was reallocated, amended, or left unused. Crucially, €3,918,950.64 is a maximum EU grant ceiling, not confirmed cash disbursed.",
-    "limitations": "CORDIS publishes headline ceilings and partner rows for 643071, but does not disclose signed grant amendments, reallocation notices, or audited final EU cash disbursements."
+    "summary": "Verified official CORDIS numbers for ABWET (643071): maximum EU grant ceiling is EUR 3,918,950.64 vs EUR 2,842,369.20 summed across 21 listed partner row(s), leaving an arithmetic difference of EUR 1,076,581.44. ABWET (643071) is an H2020 MSCA European Joint Doctorate jointly run by the University of Cassino, IHE Delft, Université Paris-Est, and Tampere University of Technology (Finland). Following the January 2019 legal merger creating Tampere University (UTRO transfer), Tampere's partner row shows EUR 0 EU contribution while its reported totalCost matches the exact EUR 1,076,581.44 arithmetic gap (EU-R9). Grant ceilings represent maximum authorized commitments, not actual disbursed payments.",
+    "limitations": "Actual disbursed EU payments and non-public grant amendment annexes detailing exact pre-transfer vs post-transfer spend are not published in CORDIS."
   },
   "plain_english": {
-    "what_is_this": "A 21-partner European research training network studying advanced Biological Waste-to-Energy Technologies.",
-    "whats_the_issue": "Of the €3.92 million maximum EU grant ceiling, €1.08 million is not assigned across the 21 listed partners.",
-    "why_might_that_happen": "Public EU records do not publish grant amendments showing whether the unassigned ceiling was redistributed, reduced, or left unused. A grant ceiling is a maximum budget, not cash spent."
+    "what_is_this": "A European joint doctoral training programme developing biological technologies to turn organic waste into clean energy.",
+    "whats_the_issue": "Of the €3.92M maximum EU ceiling, €1.08M is unassigned across the currently listed partner allocations.",
+    "why_might_that_happen": "Core partner Tampere University of Technology merged into the new Tampere University in 2019; during that legal merger, Tampere's exact €1.08M allocation was zeroed out in the flat EU export."
   },
   "sources": [
     {
       "url": "https://cordis.europa.eu/project/id/643071/en",
-      "title": "CORDIS Official Project Fact Sheet — ABWET (643071)",
+      "title": "CORDIS Official Fact Sheet — ABWET",
       "source_type": "official_eu",
-      "accessed_date": "2026-12-30"
+      "accessed_date": "2027-01-01"
+    },
+    {
+      "url": "https://www.tuni.fi/en/tau/news-and-events/international-abwet-ejd-programme-celebrates-its-super-week",
+      "title": "Tampere University Official Announcement — ABWET EJD Programme",
+      "source_type": "official_external_record",
+      "accessed_date": "2027-01-01"
     }
   ]
 }

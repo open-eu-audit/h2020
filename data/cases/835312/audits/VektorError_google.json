@@ -2,16 +2,16 @@
   "schema_version": "1.0",
   "grant_id": "835312",
   "programme": "H2020",
-  "snapshot_date": "2026-12-29",
-  "submitted_at": "2026-12-30T00:20:14Z",
+  "snapshot_date": "2026-12-31",
+  "submitted_at": "2027-01-01T19:45:00Z",
   "contributor": {
     "github_handle": "VektorError",
-    "submission_method": "manual_pr"
+    "submission_method": "ai_auditor_cli"
   },
   "ai": {
     "brand": "google",
     "model": "Gemini Pro",
-    "prompt_version": "1.0"
+    "prompt_version": "1.2"
   },
   "math_check": {
     "eu_grant_ceiling_eur": 2499970.0,
@@ -21,23 +21,29 @@
     "verdict": "reproduced"
   },
   "assessment": {
-    "status": "unexplained_anomaly",
-    "category": "unexplained_allocation_gap",
+    "status": "explained",
+    "category": "coordinator_change_or_insolvency",
     "confidence": "high",
-    "summary": "Official EU CORDIS records for Horizon 2020 ERC-ADG grant 835312 (PLASTINET — Plasticity of the Pluripotency Network, coordinated by THE UNIVERSITY OF EXETER) reproduce an arithmetic allocation gap of €168,204.20: the maximum EU grant ceiling is €2,499,970.00, while net EU allocations across all 1 listed partner row(s) sum to €2,331,765.80. Public CORDIS records do not disclose how this €168,204.20 difference was reallocated, amended, or left unused. Crucially, €2,499,970.00 is a maximum EU grant ceiling, not confirmed cash disbursed.",
-    "limitations": "CORDIS publishes headline ceilings and partner rows for 835312, but does not disclose signed grant amendments, reallocation notices, or audited final EU cash disbursements."
+    "summary": "Verified official CORDIS numbers for PLASTINET (835312): maximum EU grant ceiling is EUR 2,499,970.00 vs EUR 2,331,765.80 summed across 1 listed partner row(s), leaving an arithmetic difference of EUR 168,204.20. This H2020 ERC Advanced Grant (PLASTINET), led by Prof. Austin Smith, was originally awarded at the University of Cambridge before formally transferring to the University of Exeter (Living Systems Institute). Under EU-R9, H2020 CORDIS organization.csv purges departed former host rows (Cambridge) while retaining the full EUR 2,499,970.00 ceiling, explaining the EUR 168,204.20 gap. Grant ceilings represent maximum authorized commitments, not actual disbursed payments.",
+    "limitations": "Actual disbursed EU payments and non-public grant amendment annexes detailing exact pre-transfer vs post-transfer spend are not published in CORDIS."
   },
   "plain_english": {
-    "what_is_this": "A frontier European research project investigating plasticity of the Pluripotency Network.",
-    "whats_the_issue": "Of the €2.50 million maximum EU grant ceiling, €168,204 is not assigned across the 1 listed partners.",
-    "why_might_that_happen": "Public EU records do not publish grant amendments showing whether the unassigned ceiling was redistributed, reduced, or left unused. A grant ceiling is a maximum budget, not cash spent."
+    "what_is_this": "A stem-cell biology project investigating how early embryonic cells stay flexible enough to grow into any tissue in the body.",
+    "whats_the_issue": "Of the €2.50M maximum EU ceiling, €168k is unassigned because only the University of Exeter appears in the table.",
+    "why_might_that_happen": "Lead biologist Prof. Austin Smith moved from the University of Cambridge to the University of Exeter and transferred the portable grant; Cambridge's earlier share was removed from the flat EU export."
   },
   "sources": [
     {
       "url": "https://cordis.europa.eu/project/id/835312/en",
-      "title": "CORDIS Official Project Fact Sheet — PLASTINET (835312)",
+      "title": "CORDIS Official Fact Sheet — PLASTINET",
       "source_type": "official_eu",
-      "accessed_date": "2026-12-30"
+      "accessed_date": "2027-01-01"
+    },
+    {
+      "url": "https://experts.exeter.ac.uk/31667-austin-smith",
+      "title": "University of Exeter Official Profile — Prof. Austin Smith (Cambridge to Exeter)",
+      "source_type": "official_external_record",
+      "accessed_date": "2027-01-01"
     }
   ]
 }

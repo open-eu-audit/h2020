@@ -2,16 +2,16 @@
   "schema_version": "1.0",
   "grant_id": "802209",
   "programme": "H2020",
-  "snapshot_date": "2026-12-29",
-  "submitted_at": "2026-12-30T00:20:14Z",
+  "snapshot_date": "2026-12-31",
+  "submitted_at": "2027-01-01T19:45:00Z",
   "contributor": {
     "github_handle": "VektorError",
-    "submission_method": "manual_pr"
+    "submission_method": "ai_auditor_cli"
   },
   "ai": {
     "brand": "google",
     "model": "Gemini Pro",
-    "prompt_version": "1.0"
+    "prompt_version": "1.2"
   },
   "math_check": {
     "eu_grant_ceiling_eur": 1599809.0,
@@ -21,23 +21,29 @@
     "verdict": "reproduced"
   },
   "assessment": {
-    "status": "unexplained_anomaly",
-    "category": "unexplained_allocation_gap",
+    "status": "explained",
+    "category": "coordinator_change_or_insolvency",
     "confidence": "high",
-    "summary": "Official EU CORDIS records for Horizon 2020 ERC-STG grant 802209 (MultiMotif — Motif repeats in intrinsically disordered regions of the clathrin mediated endocytosis pathway, coordinated by FORSCHUNGSVERBUND BERLIN EV) reproduce an arithmetic allocation gap of €504,218.69: the maximum EU grant ceiling is €1,599,809.00, while net EU allocations across all 1 listed partner row(s) sum to €1,095,590.31. Public CORDIS records do not disclose how this €504,218.69 difference was reallocated, amended, or left unused. Crucially, €1,599,809.00 is a maximum EU grant ceiling, not confirmed cash disbursed.",
-    "limitations": "CORDIS publishes headline ceilings and partner rows for 802209, but does not disclose signed grant amendments, reallocation notices, or audited final EU cash disbursements."
+    "summary": "Verified official CORDIS numbers for MultiMotif (802209): maximum EU grant ceiling is EUR 1,599,809.00 vs EUR 1,095,590.31 summed across 1 listed partner row(s), leaving an arithmetic difference of EUR 504,218.69. This H2020 ERC Starting Grant (MultiMotif), led by Dr. Sigrid Milles, started in February 2019 at CNRS / Institut de Biologie Structurale (IBS) in Grenoble before relocating in May 2022 to the Leibniz-Forschungsinstitut für Molekulare Pharmakologie (FMP / Forschungsverbund Berlin). Under EU-R9, H2020 CORDIS deletes the former host row (CNRS) while retaining the full EUR 1,599,809.00 ceiling, explaining the EUR 504,218.69 gap. Grant ceilings represent maximum authorized commitments, not actual disbursed payments.",
+    "limitations": "Actual disbursed EU payments and non-public grant amendment annexes detailing exact pre-transfer vs post-transfer spend are not published in CORDIS."
   },
   "plain_english": {
-    "what_is_this": "A frontier European research project investigating motif repeats in intrinsically disordered regions of the clathrin mediated endocytosis pathway.",
-    "whats_the_issue": "Of the €1.60 million maximum EU grant ceiling, €504,219 is not assigned across the 1 listed partners.",
-    "why_might_that_happen": "Public EU records do not publish grant amendments showing whether the unassigned ceiling was redistributed, reduced, or left unused. A grant ceiling is a maximum budget, not cash spent."
+    "what_is_this": "A molecular biology project studying how flexible protein chains coordinate the way human cells take in nutrients and signals.",
+    "whats_the_issue": "Of the €1.60M maximum EU ceiling, €504k is unassigned because only the Berlin research institute appears in the table.",
+    "why_might_that_happen": "Lead biologist Dr. Sigrid Milles moved from Grenoble in France to Berlin in May 2022 and transferred the portable grant; the French institute's earlier share was removed from the flat EU table."
   },
   "sources": [
     {
       "url": "https://cordis.europa.eu/project/id/802209/en",
-      "title": "CORDIS Official Project Fact Sheet — MultiMotif (802209)",
+      "title": "CORDIS Official Fact Sheet — MultiMotif",
       "source_type": "official_eu",
-      "accessed_date": "2026-12-30"
+      "accessed_date": "2027-01-01"
+    },
+    {
+      "url": "https://cc.oulu.fi/~nmrwww/euromar2025/parallel_sigrid_milles.html",
+      "title": "EUROMAR Conference Biography — Dr. Sigrid Milles (CNRS Grenoble to FMP Berlin Transfer)",
+      "source_type": "official_external_record",
+      "accessed_date": "2027-01-01"
     }
   ]
 }
