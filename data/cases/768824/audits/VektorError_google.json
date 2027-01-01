@@ -1,0 +1,43 @@
+{
+  "schema_version": "1.0",
+  "grant_id": "768824",
+  "programme": "H2020",
+  "snapshot_date": "2026-12-29",
+  "submitted_at": "2026-12-30T00:20:14Z",
+  "contributor": {
+    "github_handle": "VektorError",
+    "submission_method": "manual_pr"
+  },
+  "ai": {
+    "brand": "google",
+    "model": "Gemini Pro",
+    "prompt_version": "1.0"
+  },
+  "math_check": {
+    "eu_grant_ceiling_eur": 5995840.0,
+    "sum_partner_allocations_eur": 5648534.82,
+    "allocation_gap_eur": 347305.18,
+    "partner_row_count": 23,
+    "verdict": "reproduced"
+  },
+  "assessment": {
+    "status": "unexplained_anomaly",
+    "category": "unexplained_allocation_gap",
+    "confidence": "high",
+    "summary": "Official EU CORDIS records for Horizon 2020 RIA grant 768824 (HYBUILD — Innovative compact HYbrid electrical/thermal storage systems for low energy BUILDings, coordinated by COMSA SAU) reproduce an arithmetic allocation gap of €347,305.18: the maximum EU grant ceiling is €5,995,840.00, while net EU allocations across all 23 listed partner row(s) sum to €5,648,534.82. Public CORDIS records do not disclose how this €347,305.18 difference was reallocated, amended, or left unused. Crucially, €5,995,840.00 is a maximum EU grant ceiling, not confirmed cash disbursed.",
+    "limitations": "CORDIS publishes headline ceilings and partner rows for 768824, but does not disclose signed grant amendments, reallocation notices, or audited final EU cash disbursements."
+  },
+  "plain_english": {
+    "what_is_this": "A 23-partner European research project working on innovative compact HYbrid electrical/thermal storage systems for low energy BUILDings.",
+    "whats_the_issue": "Of the €6.00 million maximum EU grant ceiling, €347,305 is not assigned across the 23 listed partners.",
+    "why_might_that_happen": "Public EU records do not publish grant amendments showing whether the unassigned ceiling was redistributed, reduced, or left unused. A grant ceiling is a maximum budget, not cash spent."
+  },
+  "sources": [
+    {
+      "url": "https://cordis.europa.eu/project/id/768824/en",
+      "title": "CORDIS Official Project Fact Sheet — HYBUILD (768824)",
+      "source_type": "official_eu",
+      "accessed_date": "2026-12-30"
+    }
+  ]
+}

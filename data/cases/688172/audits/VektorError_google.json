@@ -1,0 +1,43 @@
+{
+  "schema_version": "1.0",
+  "grant_id": "688172",
+  "programme": "H2020",
+  "snapshot_date": "2026-12-29",
+  "submitted_at": "2026-12-30T10:15:08Z",
+  "contributor": {
+    "github_handle": "VektorError",
+    "submission_method": "manual_pr"
+  },
+  "ai": {
+    "brand": "google",
+    "model": "Gemini Pro",
+    "prompt_version": "1.0"
+  },
+  "math_check": {
+    "eu_grant_ceiling_eur": 2917134.5,
+    "sum_partner_allocations_eur": 2917134.5,
+    "allocation_gap_eur": 0.0,
+    "partner_row_count": 9,
+    "verdict": "reproduced"
+  },
+  "assessment": {
+    "status": "explained",
+    "category": "clean_match",
+    "confidence": "high",
+    "summary": "Official EU CORDIS records for Horizon 2020 RIA grant 688172 (ICT-STREAMS — Silicon Photonics Transceiver and Routing technologies for High-End Multi-Socket Server Blades with Tb/s Throughput interconnect interfaces, coordinated by ARISTOTELIO PANEPISTIMIO THESSALONIKIS) reproduce an exact arithmetic match: the maximum EU grant ceiling of €2,917,134.50 equals the exact sum of net EU allocations across all 9 listed partner row(s) (€2,917,134.50, allocation gap €0.00). Live CORDIS verification confirms the grant is closed after completing its scheduled term with no termination flag. Headline ceilings represent maximum EU commitments rather than audited final cash disbursements.",
+    "limitations": "CORDIS publishes maximum EU grant ceilings and partner allocations for 688172, but does not disclose actual interim or final cash disbursements, national co-funding payouts, or internal financial audit statements."
+  },
+  "plain_english": {
+    "what_is_this": "A 9-partner European research project working on silicon Photonics Transceiver and Routing technologies for High-End Multi-Socket Server Blades with Tb/s Throughput interconnect interfaces.",
+    "whats_the_issue": "No discrepancy: all 9 listed partner allocations match the €2.92 million maximum EU grant ceiling to the cent, and the grant is marked closed normally.",
+    "why_might_that_happen": "This is a clean-control check confirming the public partner table adds up exactly to the EU ceiling. Grant ceilings are maximum budgets, not final cash spent."
+  },
+  "sources": [
+    {
+      "url": "https://cordis.europa.eu/project/id/688172/en",
+      "title": "CORDIS Official Project Fact Sheet — ICT-STREAMS (688172)",
+      "source_type": "official_eu",
+      "accessed_date": "2026-12-30"
+    }
+  ]
+}

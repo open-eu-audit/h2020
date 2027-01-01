@@ -1,0 +1,43 @@
+{
+  "schema_version": "1.0",
+  "grant_id": "957403",
+  "programme": "H2020",
+  "snapshot_date": "2026-12-29",
+  "submitted_at": "2026-12-30T00:38:45Z",
+  "contributor": {
+    "github_handle": "VektorError",
+    "submission_method": "manual_pr"
+  },
+  "ai": {
+    "brand": "google",
+    "model": "Gemini Pro",
+    "prompt_version": "1.0"
+  },
+  "math_check": {
+    "eu_grant_ceiling_eur": 5948029.88,
+    "sum_partner_allocations_eur": 5948029.88,
+    "allocation_gap_eur": 0.0,
+    "partner_row_count": 16,
+    "verdict": "reproduced"
+  },
+  "assessment": {
+    "status": "explained",
+    "category": "clean_match",
+    "confidence": "high",
+    "summary": "Official EU CORDIS records for Horizon 2020 IA grant 957403 (Int5Gent — Integrating 5G enabling technologies in a holistic service to physical layer 5G system platform, coordinated by EREVNITIKO PANEPISTIMIAKO INSTITOUTO SYSTIMATON EPIKOINONION KAI YPOLOGISTON) reproduce an exact arithmetic match: the maximum EU grant ceiling of €5,948,029.88 equals the exact sum of net EU allocations across all 16 listed partner row(s) (€5,948,029.88, allocation gap €0.00). Live CORDIS verification confirms the grant is closed after completing its scheduled term with no termination flag. Headline ceilings represent maximum EU commitments rather than audited final cash disbursements.",
+    "limitations": "CORDIS publishes maximum EU grant ceilings and partner allocations for 957403, but does not disclose actual interim or final cash disbursements, national co-funding payouts, or internal financial audit statements."
+  },
+  "plain_english": {
+    "what_is_this": "A 16-partner European research project working on integrating 5G enabling technologies in a holistic service to physical layer 5G system platform.",
+    "whats_the_issue": "No discrepancy: all 16 listed partner allocations match the €5.95 million maximum EU grant ceiling to the cent, and the grant is marked closed normally.",
+    "why_might_that_happen": "This is a clean-control check confirming the public partner table adds up exactly to the EU ceiling. Grant ceilings are maximum budgets, not final cash spent."
+  },
+  "sources": [
+    {
+      "url": "https://cordis.europa.eu/project/id/957403/en",
+      "title": "CORDIS Official Project Fact Sheet — Int5Gent (957403)",
+      "source_type": "official_eu",
+      "accessed_date": "2026-12-30"
+    }
+  ]
+}

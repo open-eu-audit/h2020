@@ -1,0 +1,43 @@
+{
+  "schema_version": "1.0",
+  "grant_id": "715386",
+  "programme": "H2020",
+  "snapshot_date": "2026-12-29",
+  "submitted_at": "2026-12-30T00:20:14Z",
+  "contributor": {
+    "github_handle": "VektorError",
+    "submission_method": "manual_pr"
+  },
+  "ai": {
+    "brand": "google",
+    "model": "Gemini Pro",
+    "prompt_version": "1.0"
+  },
+  "math_check": {
+    "eu_grant_ceiling_eur": 1484760.0,
+    "sum_partner_allocations_eur": 1475976.25,
+    "allocation_gap_eur": 8783.75,
+    "partner_row_count": 2,
+    "verdict": "reproduced"
+  },
+  "assessment": {
+    "status": "unexplained_anomaly",
+    "category": "unexplained_allocation_gap",
+    "confidence": "high",
+    "summary": "Official EU CORDIS records for Horizon 2020 ERC-STG grant 715386 (TOPIOS — Tracking Of Plastic In Our Seas, coordinated by UNIVERSITEIT UTRECHT) reproduce an arithmetic allocation gap of €8,783.75: the maximum EU grant ceiling is €1,484,760.00, while net EU allocations across all 2 listed partner row(s) sum to €1,475,976.25. Public CORDIS records do not disclose how this €8,783.75 difference was reallocated, amended, or left unused. Crucially, €1,484,760.00 is a maximum EU grant ceiling, not confirmed cash disbursed.",
+    "limitations": "CORDIS publishes headline ceilings and partner rows for 715386, but does not disclose signed grant amendments, reallocation notices, or audited final EU cash disbursements."
+  },
+  "plain_english": {
+    "what_is_this": "A frontier European research project investigating tracking Of Plastic In Our Seas.",
+    "whats_the_issue": "Of the €1.48 million maximum EU grant ceiling, €8,784 is not assigned across the 2 listed partners.",
+    "why_might_that_happen": "Public EU records do not publish grant amendments showing whether the unassigned ceiling was redistributed, reduced, or left unused. A grant ceiling is a maximum budget, not cash spent."
+  },
+  "sources": [
+    {
+      "url": "https://cordis.europa.eu/project/id/715386/en",
+      "title": "CORDIS Official Project Fact Sheet — TOPIOS (715386)",
+      "source_type": "official_eu",
+      "accessed_date": "2026-12-30"
+    }
+  ]
+}

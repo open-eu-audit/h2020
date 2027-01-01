@@ -1,0 +1,43 @@
+{
+  "schema_version": "1.0",
+  "grant_id": "807087",
+  "programme": "H2020",
+  "snapshot_date": "2026-12-31",
+  "submitted_at": "2026-12-31T14:01:03Z",
+  "contributor": {
+    "github_handle": "VektorError",
+    "submission_method": "manual_pr"
+  },
+  "ai": {
+    "brand": "google",
+    "model": "Gemini Pro",
+    "prompt_version": "1.1"
+  },
+  "math_check": {
+    "eu_grant_ceiling_eur": 2253128.85,
+    "sum_partner_allocations_eur": 1644048.99,
+    "allocation_gap_eur": 609079.86,
+    "partner_row_count": 1,
+    "verdict": "reproduced"
+  },
+  "assessment": {
+    "status": "explained",
+    "category": "other_documented_factor",
+    "confidence": "high",
+    "summary": "Official CORDIS data for H2020 grant 807087 (TE2 GAM 2018) lists a €2,253,128.85 maximum EU grant ceiling and €1,644,048.99 across 1 partner rows (difference €609,079.86). Under Official EU Accounting Rule EU-R4, Clean Sky 2 Joint Undertaking multi-annual Grant Agreements for Members (CS2-GAM) bundle biennial phases, Core Partners, and Linked Third Parties whose full split is omitted from CORDIS's flat organization.csv. A grant ceiling is a maximum legal commitment, not cash already disbursed.",
+    "limitations": "This audit verifies official EU open-data figures (grant ceilings and commitment totals), not non-public disbursement ledgers, bank transfers, or confidential grant amendment annexes."
+  },
+  "plain_english": {
+    "what_is_this": "A European research project focused on technology Evaluator 2 - GAM 2018.",
+    "whats_the_issue": "Clean Sky 2 multi-annual umbrella grant (€2.25M ceiling); flat EU CSV shows €1.64M across listed rows.",
+    "why_might_that_happen": "Under EU Accounting Rule EU-R4, Clean Sky 2 Joint Undertaking umbrella grants span multiple phases and linked third parties not broken out in the flat CORDIS partner table."
+  },
+  "sources": [
+    {
+      "url": "https://cordis.europa.eu/project/id/807087/en",
+      "title": "CORDIS Official Project Fact Sheet — TE2 GAM 2018 (807087)",
+      "source_type": "official_eu",
+      "accessed_date": "2026-12-30"
+    }
+  ]
+}

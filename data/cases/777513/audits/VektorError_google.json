@@ -1,0 +1,43 @@
+{
+  "schema_version": "1.0",
+  "grant_id": "777513",
+  "programme": "H2020",
+  "snapshot_date": "2026-12-29",
+  "submitted_at": "2026-12-30T00:20:14Z",
+  "contributor": {
+    "github_handle": "VektorError",
+    "submission_method": "manual_pr"
+  },
+  "ai": {
+    "brand": "google",
+    "model": "Gemini Pro",
+    "prompt_version": "1.0"
+  },
+  "math_check": {
+    "eu_grant_ceiling_eur": 3153652.5,
+    "sum_partner_allocations_eur": 3137413.31,
+    "allocation_gap_eur": 16239.19,
+    "partner_row_count": 22,
+    "verdict": "reproduced"
+  },
+  "assessment": {
+    "status": "unexplained_anomaly",
+    "category": "unexplained_allocation_gap",
+    "confidence": "high",
+    "summary": "Official EU CORDIS records for Horizon 2020 RIA grant 777513 (IMPACT-2 — Indicator Monitoring for a new railway PAradigm in seamlessly integrated Cross modal Transport chains – Phase 2, coordinated by TRAFIKVERKET - TRV) reproduce an arithmetic allocation gap of €16,239.19: the maximum EU grant ceiling is €3,153,652.50, while net EU allocations across all 22 listed partner row(s) sum to €3,137,413.31. Public CORDIS records do not disclose how this €16,239.19 difference was reallocated, amended, or left unused. Crucially, €3,153,652.50 is a maximum EU grant ceiling, not confirmed cash disbursed.",
+    "limitations": "CORDIS publishes headline ceilings and partner rows for 777513, but does not disclose signed grant amendments, reallocation notices, or audited final EU cash disbursements."
+  },
+  "plain_english": {
+    "what_is_this": "A 22-partner European research project working on indicator Monitoring for a new railway PAradigm in seamlessly integrated Cross modal Transport chains – Phase 2.",
+    "whats_the_issue": "Of the €3.15 million maximum EU grant ceiling, €16,239 is not assigned across the 22 listed partners.",
+    "why_might_that_happen": "Public EU records do not publish grant amendments showing whether the unassigned ceiling was redistributed, reduced, or left unused. A grant ceiling is a maximum budget, not cash spent."
+  },
+  "sources": [
+    {
+      "url": "https://cordis.europa.eu/project/id/777513/en",
+      "title": "CORDIS Official Project Fact Sheet — IMPACT-2 (777513)",
+      "source_type": "official_eu",
+      "accessed_date": "2026-12-30"
+    }
+  ]
+}

@@ -1,0 +1,43 @@
+{
+  "schema_version": "1.0",
+  "grant_id": "957837",
+  "programme": "H2020",
+  "snapshot_date": "2026-12-29",
+  "submitted_at": "2026-12-30T00:20:14Z",
+  "contributor": {
+    "github_handle": "VektorError",
+    "submission_method": "manual_pr"
+  },
+  "ai": {
+    "brand": "google",
+    "model": "Gemini Pro",
+    "prompt_version": "1.0"
+  },
+  "math_check": {
+    "eu_grant_ceiling_eur": 5992597.5,
+    "sum_partner_allocations_eur": 5792806.83,
+    "allocation_gap_eur": 199790.67,
+    "partner_row_count": 17,
+    "verdict": "reproduced"
+  },
+  "assessment": {
+    "status": "unexplained_anomaly",
+    "category": "unexplained_allocation_gap",
+    "confidence": "high",
+    "summary": "Official EU CORDIS records for Horizon 2020 IA grant 957837 (REDREAM — REAL CONSUMER ENGAGEMENT THROUGH A NEW USER-CENTRIC ECOSYSTEM DEVELOPMENT FOR END-USERS’ASSETS IN A MULTI-MARKET SCENARIO, coordinated by UNIVERSIDAD PONTIFICIA COMILLAS) reproduce an arithmetic allocation gap of €199,790.67: the maximum EU grant ceiling is €5,992,597.50, while net EU allocations across all 17 listed partner row(s) sum to €5,792,806.83. Public CORDIS records do not disclose how this €199,790.67 difference was reallocated, amended, or left unused. Crucially, €5,992,597.50 is a maximum EU grant ceiling, not confirmed cash disbursed.",
+    "limitations": "CORDIS publishes headline ceilings and partner rows for 957837, but does not disclose signed grant amendments, reallocation notices, or audited final EU cash disbursements."
+  },
+  "plain_english": {
+    "what_is_this": "A 17-partner European research project working on real consumer engagement through a new user-centric ecosystem development for end-users’assets in a multi-market scenario.",
+    "whats_the_issue": "Of the €5.99 million maximum EU grant ceiling, €199,791 is not assigned across the 17 listed partners.",
+    "why_might_that_happen": "Public EU records do not publish grant amendments showing whether the unassigned ceiling was redistributed, reduced, or left unused. A grant ceiling is a maximum budget, not cash spent."
+  },
+  "sources": [
+    {
+      "url": "https://cordis.europa.eu/project/id/957837/en",
+      "title": "CORDIS Official Project Fact Sheet — REDREAM (957837)",
+      "source_type": "official_eu",
+      "accessed_date": "2026-12-30"
+    }
+  ]
+}

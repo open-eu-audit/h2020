@@ -1,0 +1,43 @@
+{
+  "schema_version": "1.0",
+  "grant_id": "873387",
+  "programme": "H2020",
+  "snapshot_date": "2026-12-29",
+  "submitted_at": "2026-12-30T10:15:08Z",
+  "contributor": {
+    "github_handle": "VektorError",
+    "submission_method": "manual_pr"
+  },
+  "ai": {
+    "brand": "google",
+    "model": "Gemini Pro",
+    "prompt_version": "1.0"
+  },
+  "math_check": {
+    "eu_grant_ceiling_eur": 1897708.05,
+    "sum_partner_allocations_eur": 1897708.05,
+    "allocation_gap_eur": 0.0,
+    "partner_row_count": 1,
+    "verdict": "reproduced"
+  },
+  "assessment": {
+    "status": "explained",
+    "category": "clean_match",
+    "confidence": "high",
+    "summary": "Official EU CORDIS records for Horizon 2020 SME-2 grant 873387 (METAMORFOSIS — Disrupting the sports nutrition market with a healthy, high-performance, bee product-based energy gel in highly innovative compostable packaging, coordinated by FOOD SOURCING SPECIALISTS SL) reproduce an exact arithmetic match: the maximum EU grant ceiling of €1,897,708.05 equals the exact sum of net EU allocations across all 1 listed partner row(s) (€1,897,708.05, allocation gap €0.00). Live CORDIS verification confirms the grant is closed after completing its scheduled term with no termination flag. Headline ceilings represent maximum EU commitments rather than audited final cash disbursements.",
+    "limitations": "CORDIS publishes maximum EU grant ceilings and partner allocations for 873387, but does not disclose actual interim or final cash disbursements, national co-funding payouts, or internal financial audit statements."
+  },
+  "plain_english": {
+    "what_is_this": "A European small-business innovation project developing disrupting the sports nutrition market with a healthy, high-performance, bee product-based energy gel in highly innovative compostable packaging.",
+    "whats_the_issue": "No discrepancy: the sole beneficiary match the €1.90 million maximum EU grant ceiling to the cent, and the grant is marked closed normally.",
+    "why_might_that_happen": "This is a clean-control check confirming the public partner table adds up exactly to the EU ceiling. Grant ceilings are maximum budgets, not final cash spent."
+  },
+  "sources": [
+    {
+      "url": "https://cordis.europa.eu/project/id/873387/en",
+      "title": "CORDIS Official Project Fact Sheet — METAMORFOSIS (873387)",
+      "source_type": "official_eu",
+      "accessed_date": "2026-12-30"
+    }
+  ]
+}

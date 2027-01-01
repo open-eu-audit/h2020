@@ -1,0 +1,43 @@
+{
+  "schema_version": "1.0",
+  "grant_id": "847606",
+  "programme": "H2020",
+  "snapshot_date": "2026-12-29",
+  "submitted_at": "2026-12-30T10:15:08Z",
+  "contributor": {
+    "github_handle": "VektorError",
+    "submission_method": "manual_pr"
+  },
+  "ai": {
+    "brand": "google",
+    "model": "Gemini Pro",
+    "prompt_version": "1.0"
+  },
+  "math_check": {
+    "eu_grant_ceiling_eur": 2352452.01,
+    "sum_partner_allocations_eur": 2352452.01,
+    "allocation_gap_eur": 0.0,
+    "partner_row_count": 11,
+    "verdict": "reproduced"
+  },
+  "assessment": {
+    "status": "explained",
+    "category": "clean_match",
+    "confidence": "high",
+    "summary": "Official EU CORDIS records for Horizon 2020 IA grant 847606 (sCO2-4-NPP — INNOVATIVE SCO2-BASED HEAT REMOVAL TECHNOLOGY FOR AN INCREASED LEVEL OF SAFETY OF NUCLEAR POWER PLANTS, coordinated by ELECTRICITE DE FRANCE) reproduce an exact arithmetic match: the maximum EU grant ceiling of €2,352,452.01 equals the exact sum of net EU allocations across all 11 listed partner row(s) (€2,352,452.01, allocation gap €0.00). Live CORDIS verification confirms the grant is closed after completing its scheduled term with no termination flag. Headline ceilings represent maximum EU commitments rather than audited final cash disbursements.",
+    "limitations": "CORDIS publishes maximum EU grant ceilings and partner allocations for 847606, but does not disclose actual interim or final cash disbursements, national co-funding payouts, or internal financial audit statements."
+  },
+  "plain_english": {
+    "what_is_this": "A 11-partner European research project working on innovative sco2-based heat removal technology for an increased level of safety of nuclear power plants.",
+    "whats_the_issue": "No discrepancy: all 11 listed partner allocations match the €2.35 million maximum EU grant ceiling to the cent, and the grant is marked closed normally.",
+    "why_might_that_happen": "This is a clean-control check confirming the public partner table adds up exactly to the EU ceiling. Grant ceilings are maximum budgets, not final cash spent."
+  },
+  "sources": [
+    {
+      "url": "https://cordis.europa.eu/project/id/847606/en",
+      "title": "CORDIS Official Project Fact Sheet — sCO2-4-NPP (847606)",
+      "source_type": "official_eu",
+      "accessed_date": "2026-12-30"
+    }
+  ]
+}

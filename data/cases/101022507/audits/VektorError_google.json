@@ -1,0 +1,43 @@
+{
+  "schema_version": "1.0",
+  "grant_id": "101022507",
+  "programme": "H2020",
+  "snapshot_date": "2026-12-29",
+  "submitted_at": "2026-12-30T10:15:08Z",
+  "contributor": {
+    "github_handle": "VektorError",
+    "submission_method": "manual_pr"
+  },
+  "ai": {
+    "brand": "google",
+    "model": "Gemini Pro",
+    "prompt_version": "1.0"
+  },
+  "math_check": {
+    "eu_grant_ceiling_eur": 4448838.75,
+    "sum_partner_allocations_eur": 4448838.75,
+    "allocation_gap_eur": 0.0,
+    "partner_row_count": 11,
+    "verdict": "reproduced"
+  },
+  "assessment": {
+    "status": "explained",
+    "category": "clean_match",
+    "confidence": "high",
+    "summary": "Official EU CORDIS records for Horizon 2020 RIA grant 101022507 (LAURELIN — Selective CO2 conversion to renewable methanol through innovative heterogeneous catalyst systems optimized for advanced hydrogenation technologies (microwave, plasma and magnetic induction)., coordinated by AIMPLAS - ASOCIACION DE INVESTIGACION DE MATERIALES PLASTICOS Y CONEXAS) reproduce an exact arithmetic match: the maximum EU grant ceiling of €4,448,838.75 equals the exact sum of net EU allocations across all 11 listed partner row(s) (€4,448,838.75, allocation gap €0.00). Live CORDIS verification confirms the grant is closed after completing its scheduled term with no termination flag. Headline ceilings represent maximum EU commitments rather than audited final cash disbursements.",
+    "limitations": "CORDIS publishes maximum EU grant ceilings and partner allocations for 101022507, but does not disclose actual interim or final cash disbursements, national co-funding payouts, or internal financial audit statements."
+  },
+  "plain_english": {
+    "what_is_this": "A 11-partner European research project working on selective CO2 conversion to renewable methanol through innovative heterogeneous catalyst systems optimized for advanced hydrogenation technologies (microwave, plasma and magnetic induction).",
+    "whats_the_issue": "No discrepancy: all 11 listed partner allocations match the €4.45 million maximum EU grant ceiling to the cent, and the grant is marked closed normally.",
+    "why_might_that_happen": "This is a clean-control check confirming the public partner table adds up exactly to the EU ceiling. Grant ceilings are maximum budgets, not final cash spent."
+  },
+  "sources": [
+    {
+      "url": "https://cordis.europa.eu/project/id/101022507/en",
+      "title": "CORDIS Official Project Fact Sheet — LAURELIN (101022507)",
+      "source_type": "official_eu",
+      "accessed_date": "2026-12-30"
+    }
+  ]
+}

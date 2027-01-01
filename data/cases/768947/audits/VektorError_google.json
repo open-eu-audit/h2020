@@ -1,0 +1,43 @@
+{
+  "schema_version": "1.0",
+  "grant_id": "768947",
+  "programme": "H2020",
+  "snapshot_date": "2026-12-29",
+  "submitted_at": "2026-12-30T00:20:14Z",
+  "contributor": {
+    "github_handle": "VektorError",
+    "submission_method": "manual_pr"
+  },
+  "ai": {
+    "brand": "google",
+    "model": "Gemini Pro",
+    "prompt_version": "1.0"
+  },
+  "math_check": {
+    "eu_grant_ceiling_eur": 6989395.0,
+    "sum_partner_allocations_eur": 6875860.69,
+    "allocation_gap_eur": 113534.31,
+    "partner_row_count": 26,
+    "verdict": "reproduced"
+  },
+  "assessment": {
+    "status": "unexplained_anomaly",
+    "category": "unexplained_allocation_gap",
+    "confidence": "high",
+    "summary": "Official EU CORDIS records for Horizon 2020 RIA grant 768947 (OSCCAR — Future Occupant Safety for Crashes in Cars, coordinated by VIRTUAL VEHICLE RESEARCH GMBH) reproduce an arithmetic allocation gap of €113,534.31: the maximum EU grant ceiling is €6,989,395.00, while net EU allocations across all 26 listed partner row(s) sum to €6,875,860.69. Public CORDIS records do not disclose how this €113,534.31 difference was reallocated, amended, or left unused. Crucially, €6,989,395.00 is a maximum EU grant ceiling, not confirmed cash disbursed.",
+    "limitations": "CORDIS publishes headline ceilings and partner rows for 768947, but does not disclose signed grant amendments, reallocation notices, or audited final EU cash disbursements."
+  },
+  "plain_english": {
+    "what_is_this": "A 26-partner European research project working on future Occupant Safety for Crashes in Cars.",
+    "whats_the_issue": "Of the €6.99 million maximum EU grant ceiling, €113,534 is not assigned across the 26 listed partners.",
+    "why_might_that_happen": "Public EU records do not publish grant amendments showing whether the unassigned ceiling was redistributed, reduced, or left unused. A grant ceiling is a maximum budget, not cash spent."
+  },
+  "sources": [
+    {
+      "url": "https://cordis.europa.eu/project/id/768947/en",
+      "title": "CORDIS Official Project Fact Sheet — OSCCAR (768947)",
+      "source_type": "official_eu",
+      "accessed_date": "2026-12-30"
+    }
+  ]
+}

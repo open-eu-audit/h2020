@@ -1,0 +1,43 @@
+{
+  "schema_version": "1.0",
+  "grant_id": "732420",
+  "programme": "H2020",
+  "snapshot_date": "2026-12-29",
+  "submitted_at": "2026-12-30T11:49:45Z",
+  "contributor": {
+    "github_handle": "VektorError",
+    "submission_method": "manual_pr"
+  },
+  "ai": {
+    "brand": "google",
+    "model": "Gemini Pro",
+    "prompt_version": "1.0"
+  },
+  "math_check": {
+    "eu_grant_ceiling_eur": 999541.88,
+    "sum_partner_allocations_eur": 999541.88,
+    "allocation_gap_eur": 0.0,
+    "partner_row_count": 7,
+    "verdict": "reproduced"
+  },
+  "assessment": {
+    "status": "explained",
+    "category": "clean_match",
+    "confidence": "high",
+    "summary": "Official EU CORDIS records for Horizon 2020 IA grant 732420 (e-Confidence — Confidence in behaviour changes through serious games, coordinated by FUNDACION INSTITUTO TECNOLOGICO DE CASTILLA Y LEON) reproduce an exact arithmetic match: the maximum EU grant ceiling of €999,541.88 equals the exact sum of net EU allocations across all 7 listed partner row(s) (€999,541.88, allocation gap €0.00). Live CORDIS verification confirms the grant is closed after completing its scheduled term with no termination flag. Headline ceilings represent maximum EU commitments rather than audited final cash disbursements.",
+    "limitations": "CORDIS publishes maximum EU grant ceilings and partner allocations for 732420, but does not disclose actual interim or final cash disbursements, national co-funding payouts, or internal financial audit statements."
+  },
+  "plain_english": {
+    "what_is_this": "A 7-partner European research project working on confidence in behaviour changes through serious games.",
+    "whats_the_issue": "No discrepancy: all 7 listed partner allocations match the €999,542 maximum EU grant ceiling to the cent, and the grant is marked closed normally.",
+    "why_might_that_happen": "This is a clean-control check confirming the public partner table adds up exactly to the EU ceiling. Grant ceilings are maximum budgets, not final cash spent."
+  },
+  "sources": [
+    {
+      "url": "https://cordis.europa.eu/project/id/732420/en",
+      "title": "CORDIS Official Project Fact Sheet — e-Confidence (732420)",
+      "source_type": "official_eu",
+      "accessed_date": "2026-12-30"
+    }
+  ]
+}

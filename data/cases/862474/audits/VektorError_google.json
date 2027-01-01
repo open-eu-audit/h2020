@@ -1,0 +1,43 @@
+{
+  "schema_version": "1.0",
+  "grant_id": "862474",
+  "programme": "H2020",
+  "snapshot_date": "2026-12-29",
+  "submitted_at": "2026-12-30T00:20:14Z",
+  "contributor": {
+    "github_handle": "VektorError",
+    "submission_method": "manual_pr"
+  },
+  "ai": {
+    "brand": "google",
+    "model": "Gemini Pro",
+    "prompt_version": "1.0"
+  },
+  "math_check": {
+    "eu_grant_ceiling_eur": 4705038.38,
+    "sum_partner_allocations_eur": 4043283.75,
+    "allocation_gap_eur": 661754.63,
+    "partner_row_count": 11,
+    "verdict": "reproduced"
+  },
+  "assessment": {
+    "status": "unexplained_anomaly",
+    "category": "unexplained_allocation_gap",
+    "confidence": "high",
+    "summary": "Official EU CORDIS records for Horizon 2020 IA grant 862474 (RoLA-FLEX — Roll-2-Roll and Photolithography post-processed with LAser digital technology for FLEXible photovoltaics and wearable displays, coordinated by ETHNICON METSOVION POLYTECHNION) reproduce an arithmetic allocation gap of €661,754.63: the maximum EU grant ceiling is €4,705,038.38, while net EU allocations across all 11 listed partner row(s) sum to €4,043,283.75. Public CORDIS records do not disclose how this €661,754.63 difference was reallocated, amended, or left unused. Crucially, €4,705,038.38 is a maximum EU grant ceiling, not confirmed cash disbursed.",
+    "limitations": "CORDIS publishes headline ceilings and partner rows for 862474, but does not disclose signed grant amendments, reallocation notices, or audited final EU cash disbursements."
+  },
+  "plain_english": {
+    "what_is_this": "A 11-partner European research project working on roll-2-Roll and Photolithography post-processed with LAser digital technology for FLEXible photovoltaics and wearable displays.",
+    "whats_the_issue": "Of the €4.71 million maximum EU grant ceiling, €661,755 is not assigned across the 11 listed partners.",
+    "why_might_that_happen": "Public EU records do not publish grant amendments showing whether the unassigned ceiling was redistributed, reduced, or left unused. A grant ceiling is a maximum budget, not cash spent."
+  },
+  "sources": [
+    {
+      "url": "https://cordis.europa.eu/project/id/862474/en",
+      "title": "CORDIS Official Project Fact Sheet — RoLA-FLEX (862474)",
+      "source_type": "official_eu",
+      "accessed_date": "2026-12-30"
+    }
+  ]
+}

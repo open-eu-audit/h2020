@@ -1,0 +1,43 @@
+{
+  "schema_version": "1.0",
+  "grant_id": "778608",
+  "programme": "H2020",
+  "snapshot_date": "2026-12-29",
+  "submitted_at": "2026-12-30T11:49:45Z",
+  "contributor": {
+    "github_handle": "VektorError",
+    "submission_method": "manual_pr"
+  },
+  "ai": {
+    "brand": "google",
+    "model": "Gemini Pro",
+    "prompt_version": "1.0"
+  },
+  "math_check": {
+    "eu_grant_ceiling_eur": 1363950.0,
+    "sum_partner_allocations_eur": 1363950.0,
+    "allocation_gap_eur": 0.0,
+    "partner_row_count": 1,
+    "verdict": "reproduced"
+  },
+  "assessment": {
+    "status": "explained",
+    "category": "clean_match",
+    "confidence": "high",
+    "summary": "Official EU CORDIS records for Horizon 2020 SME-2 grant 778608 (tCat — Disrupting the rail maintenance sector thanks to the most cost-efficient solution to auscultate railways overhead lines reducing costs up to 80%, coordinated by TELEFONOS LINEAS Y CENTRALES SA) reproduce an exact arithmetic match: the maximum EU grant ceiling of €1,363,950.00 equals the exact sum of net EU allocations across all 1 listed partner row(s) (€1,363,950.00, allocation gap €0.00). Live CORDIS verification confirms the grant is closed after completing its scheduled term with no termination flag. Headline ceilings represent maximum EU commitments rather than audited final cash disbursements.",
+    "limitations": "CORDIS publishes maximum EU grant ceilings and partner allocations for 778608, but does not disclose actual interim or final cash disbursements, national co-funding payouts, or internal financial audit statements."
+  },
+  "plain_english": {
+    "what_is_this": "A European small-business innovation project developing disrupting the rail maintenance sector thanks to the most cost-efficient solution to auscultate railways overhead lines reducing costs up to 80%.",
+    "whats_the_issue": "No discrepancy: the sole beneficiary match the €1.36 million maximum EU grant ceiling to the cent, and the grant is marked closed normally.",
+    "why_might_that_happen": "This is a clean-control check confirming the public partner table adds up exactly to the EU ceiling. Grant ceilings are maximum budgets, not final cash spent."
+  },
+  "sources": [
+    {
+      "url": "https://cordis.europa.eu/project/id/778608/en",
+      "title": "CORDIS Official Project Fact Sheet — tCat (778608)",
+      "source_type": "official_eu",
+      "accessed_date": "2026-12-30"
+    }
+  ]
+}

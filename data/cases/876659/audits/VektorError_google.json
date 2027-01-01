@@ -1,0 +1,43 @@
+{
+  "schema_version": "1.0",
+  "grant_id": "876659",
+  "programme": "H2020",
+  "snapshot_date": "2026-12-29",
+  "submitted_at": "2026-12-30T00:20:14Z",
+  "contributor": {
+    "github_handle": "VektorError",
+    "submission_method": "manual_pr"
+  },
+  "ai": {
+    "brand": "google",
+    "model": "Gemini Pro",
+    "prompt_version": "1.0"
+  },
+  "math_check": {
+    "eu_grant_ceiling_eur": 24862592.08,
+    "sum_partner_allocations_eur": 24720595.2,
+    "allocation_gap_eur": 141996.88,
+    "partner_row_count": 85,
+    "verdict": "reproduced"
+  },
+  "assessment": {
+    "status": "unexplained_anomaly",
+    "category": "unexplained_allocation_gap",
+    "confidence": "high",
+    "summary": "Official EU CORDIS records for Horizon 2020 IA grant 876659 (iRel40 — Intelligent Reliability 4.0, coordinated by INFINEON TECHNOLOGIES AG) reproduce an arithmetic allocation gap of €141,996.88: the maximum EU grant ceiling is €24,862,592.08, while net EU allocations across all 85 listed partner row(s) sum to €24,720,595.20. Public CORDIS records do not disclose how this €141,996.88 difference was reallocated, amended, or left unused. Crucially, €24,862,592.08 is a maximum EU grant ceiling, not confirmed cash disbursed.",
+    "limitations": "CORDIS publishes headline ceilings and partner rows for 876659, but does not disclose signed grant amendments, reallocation notices, or audited final EU cash disbursements."
+  },
+  "plain_english": {
+    "what_is_this": "A 85-partner European research project working on intelligent Reliability 4.0.",
+    "whats_the_issue": "Of the €24.86 million maximum EU grant ceiling, €141,997 is not assigned across the 85 listed partners.",
+    "why_might_that_happen": "Public EU records do not publish grant amendments showing whether the unassigned ceiling was redistributed, reduced, or left unused. A grant ceiling is a maximum budget, not cash spent."
+  },
+  "sources": [
+    {
+      "url": "https://cordis.europa.eu/project/id/876659/en",
+      "title": "CORDIS Official Project Fact Sheet — iRel40 (876659)",
+      "source_type": "official_eu",
+      "accessed_date": "2026-12-30"
+    }
+  ]
+}

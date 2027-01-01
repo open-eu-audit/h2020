@@ -1,0 +1,43 @@
+{
+  "schema_version": "1.0",
+  "grant_id": "945119",
+  "programme": "H2020",
+  "snapshot_date": "2026-12-29",
+  "submitted_at": "2026-12-30T00:38:45Z",
+  "contributor": {
+    "github_handle": "VektorError",
+    "submission_method": "manual_pr"
+  },
+  "ai": {
+    "brand": "google",
+    "model": "Gemini Pro",
+    "prompt_version": "1.0"
+  },
+  "math_check": {
+    "eu_grant_ceiling_eur": 7161436.5,
+    "sum_partner_allocations_eur": 7161436.5,
+    "allocation_gap_eur": 0.0,
+    "partner_row_count": 31,
+    "verdict": "reproduced"
+  },
+  "assessment": {
+    "status": "explained",
+    "category": "clean_match",
+    "confidence": "high",
+    "summary": "Official EU CORDIS records for Horizon 2020 RIA grant 945119 (STOPSTORM — A PROSPECTIVE EUROPEAN VALIDATION COHORT FOR STEREOTACTIC THERAPY OF RE-ENTRANT TACHYCARDIA, coordinated by CHRISTIAN-ALBRECHTS-UNIVERSITAET ZU KIEL) reproduce an exact arithmetic match: the maximum EU grant ceiling of €7,161,436.50 equals the exact sum of net EU allocations across all 31 listed partner row(s) (€7,161,436.50, allocation gap €0.00). Live CORDIS verification confirms the grant is active/signed (2021-05-01 to 2027-04-30) with no termination flag. The partner table includes 2 ended participation entry/entries, with all remaining partner allocations reconciling exactly to the headline ceiling. Headline ceilings represent maximum EU commitments rather than audited final cash disbursements.",
+    "limitations": "CORDIS publishes maximum EU grant ceilings and partner allocations for 945119, but does not disclose actual interim or final cash disbursements, national co-funding payouts, or internal financial audit statements."
+  },
+  "plain_english": {
+    "what_is_this": "A 31-partner European research project working on a prospective european validation cohort for stereotactic therapy of re-entrant tachycardia.",
+    "whats_the_issue": "No discrepancy: all 31 listed partner allocations match the €7.16 million maximum EU grant ceiling to the cent, and the grant is active with no warning flags.",
+    "why_might_that_happen": "This is a clean-control check confirming the public partner table adds up exactly to the EU ceiling. Grant ceilings are maximum budgets, not final cash spent."
+  },
+  "sources": [
+    {
+      "url": "https://cordis.europa.eu/project/id/945119/en",
+      "title": "CORDIS Official Project Fact Sheet — STOPSTORM (945119)",
+      "source_type": "official_eu",
+      "accessed_date": "2026-12-30"
+    }
+  ]
+}

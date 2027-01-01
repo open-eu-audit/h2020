@@ -1,0 +1,43 @@
+{
+  "schema_version": "1.0",
+  "grant_id": "730826",
+  "programme": "H2020",
+  "snapshot_date": "2026-12-29",
+  "submitted_at": "2026-12-30T13:00:49Z",
+  "contributor": {
+    "github_handle": "VektorError",
+    "submission_method": "manual_pr"
+  },
+  "ai": {
+    "brand": "google",
+    "model": "Gemini Pro",
+    "prompt_version": "1.0"
+  },
+  "math_check": {
+    "eu_grant_ceiling_eur": 50000.0,
+    "sum_partner_allocations_eur": 50000.0,
+    "allocation_gap_eur": 0.0,
+    "partner_row_count": 3,
+    "verdict": "reproduced"
+  },
+  "assessment": {
+    "status": "explained",
+    "category": "clean_match",
+    "confidence": "high",
+    "summary": "Official EU CORDIS records for Horizon 2020 CSA grant 730826 (SME-SEALING — A Peer learning based pilot scheme for using the H2020 Seal of Excellence at national level, coordinated by CENTRO PARA EL DESARROLLO TECNOLOGICO Y LA INNOVACION E.P.E.) reproduce an exact arithmetic match: the maximum EU grant ceiling of €50,000.00 equals the exact sum of net EU allocations across all 3 listed partner row(s) (€50,000.00, allocation gap €0.00). Live CORDIS verification confirms the grant is closed after completing its scheduled term with no termination flag. Headline ceilings represent maximum EU commitments rather than audited final cash disbursements.",
+    "limitations": "CORDIS publishes maximum EU grant ceilings and partner allocations for 730826, but does not disclose actual interim or final cash disbursements, national co-funding payouts, or internal financial audit statements."
+  },
+  "plain_english": {
+    "what_is_this": "A 3-partner European research project working on A Peer learning based pilot scheme for using the H2020 Seal of Excellence at national level.",
+    "whats_the_issue": "No discrepancy: all 3 listed partner allocations match the €50,000 maximum EU grant ceiling to the cent, and the grant is marked closed normally.",
+    "why_might_that_happen": "This is a clean-control check confirming the public partner table adds up exactly to the EU ceiling. Grant ceilings are maximum budgets, not final cash spent."
+  },
+  "sources": [
+    {
+      "url": "https://cordis.europa.eu/project/id/730826/en",
+      "title": "CORDIS Official Project Fact Sheet — SME-SEALING (730826)",
+      "source_type": "official_eu",
+      "accessed_date": "2026-12-30"
+    }
+  ]
+}

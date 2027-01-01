@@ -1,0 +1,43 @@
+{
+  "schema_version": "1.0",
+  "grant_id": "784345",
+  "programme": "H2020",
+  "snapshot_date": "2026-12-29",
+  "submitted_at": "2026-12-30T11:49:45Z",
+  "contributor": {
+    "github_handle": "VektorError",
+    "submission_method": "manual_pr"
+  },
+  "ai": {
+    "brand": "google",
+    "model": "Gemini Pro",
+    "prompt_version": "1.0"
+  },
+  "math_check": {
+    "eu_grant_ceiling_eur": 772959.25,
+    "sum_partner_allocations_eur": 772959.25,
+    "allocation_gap_eur": 0.0,
+    "partner_row_count": 1,
+    "verdict": "reproduced"
+  },
+  "assessment": {
+    "status": "explained",
+    "category": "clean_match",
+    "confidence": "high",
+    "summary": "Official EU CORDIS records for Horizon 2020 SME-2 grant 784345 (ST WI-FI — Innovative model of a simultaneous translation service, consisting in a cloud-based software platform that delivers audio translations to venue audience through automated managed Wi-Fi networks., coordinated by ABLIO S.R.L.) reproduce an exact arithmetic match: the maximum EU grant ceiling of €772,959.25 equals the exact sum of net EU allocations across all 1 listed partner row(s) (€772,959.25, allocation gap €0.00). Live CORDIS verification confirms the grant is closed after completing its scheduled term with no termination flag. Headline ceilings represent maximum EU commitments rather than audited final cash disbursements.",
+    "limitations": "CORDIS publishes maximum EU grant ceilings and partner allocations for 784345, but does not disclose actual interim or final cash disbursements, national co-funding payouts, or internal financial audit statements."
+  },
+  "plain_english": {
+    "what_is_this": "A European small-business innovation project developing innovative model of a simultaneous translation service, consisting in a cloud-based software platform that delivers audio translations to venue audience through automated managed Wi-Fi networks.",
+    "whats_the_issue": "No discrepancy: the sole beneficiary match the €772,959 maximum EU grant ceiling to the cent, and the grant is marked closed normally.",
+    "why_might_that_happen": "This is a clean-control check confirming the public partner table adds up exactly to the EU ceiling. Grant ceilings are maximum budgets, not final cash spent."
+  },
+  "sources": [
+    {
+      "url": "https://cordis.europa.eu/project/id/784345/en",
+      "title": "CORDIS Official Project Fact Sheet — ST WI-FI (784345)",
+      "source_type": "official_eu",
+      "accessed_date": "2026-12-30"
+    }
+  ]
+}

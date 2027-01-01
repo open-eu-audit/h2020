@@ -1,0 +1,43 @@
+{
+  "schema_version": "1.0",
+  "grant_id": "644971",
+  "programme": "H2020",
+  "snapshot_date": "2026-12-29",
+  "submitted_at": "2026-12-30T00:20:14Z",
+  "contributor": {
+    "github_handle": "VektorError",
+    "submission_method": "manual_pr"
+  },
+  "ai": {
+    "brand": "google",
+    "model": "Gemini Pro",
+    "prompt_version": "1.0"
+  },
+  "math_check": {
+    "eu_grant_ceiling_eur": 841500.0,
+    "sum_partner_allocations_eur": 787500.0,
+    "allocation_gap_eur": 54000.0,
+    "partner_row_count": 10,
+    "verdict": "reproduced"
+  },
+  "assessment": {
+    "status": "unexplained_anomaly",
+    "category": "unexplained_allocation_gap",
+    "confidence": "high",
+    "summary": "Official EU CORDIS records for Horizon 2020 MSCA-RISE grant 644971 (FabSurfWAR — Design and Fabrication of Functional Surfaces with Controllable Wettability, Adhesion and Reflectivity, coordinated by UNIVERSITY OF WARWICK) reproduce an arithmetic allocation gap of €54,000.00: the maximum EU grant ceiling is €841,500.00, while net EU allocations across all 10 listed partner row(s) sum to €787,500.00. Public CORDIS records do not disclose how this €54,000.00 difference was reallocated, amended, or left unused. Crucially, €841,500.00 is a maximum EU grant ceiling, not confirmed cash disbursed.",
+    "limitations": "CORDIS publishes headline ceilings and partner rows for 644971, but does not disclose signed grant amendments, reallocation notices, or audited final EU cash disbursements."
+  },
+  "plain_english": {
+    "what_is_this": "A 10-partner European research training network studying design and Fabrication of Functional Surfaces with Controllable Wettability, Adhesion and Reflectivity.",
+    "whats_the_issue": "Of the €841,500 maximum EU grant ceiling, €54,000 is not assigned across the 10 listed partners.",
+    "why_might_that_happen": "Public EU records do not publish grant amendments showing whether the unassigned ceiling was redistributed, reduced, or left unused. A grant ceiling is a maximum budget, not cash spent."
+  },
+  "sources": [
+    {
+      "url": "https://cordis.europa.eu/project/id/644971/en",
+      "title": "CORDIS Official Project Fact Sheet — FabSurfWAR (644971)",
+      "source_type": "official_eu",
+      "accessed_date": "2026-12-30"
+    }
+  ]
+}

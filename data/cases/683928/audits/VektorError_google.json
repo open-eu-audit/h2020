@@ -1,0 +1,43 @@
+{
+  "schema_version": "1.0",
+  "grant_id": "683928",
+  "programme": "H2020",
+  "snapshot_date": "2026-12-29",
+  "submitted_at": "2026-12-30T10:15:08Z",
+  "contributor": {
+    "github_handle": "VektorError",
+    "submission_method": "manual_pr"
+  },
+  "ai": {
+    "brand": "google",
+    "model": "Gemini Pro",
+    "prompt_version": "1.0"
+  },
+  "math_check": {
+    "eu_grant_ceiling_eur": 1633601.38,
+    "sum_partner_allocations_eur": 1633601.38,
+    "allocation_gap_eur": 0.0,
+    "partner_row_count": 1,
+    "verdict": "reproduced"
+  },
+  "assessment": {
+    "status": "explained",
+    "category": "clean_match",
+    "confidence": "high",
+    "summary": "Official EU CORDIS records for Horizon 2020 SME-2 grant 683928 (REPHLECT — Recovering Europe´s PHotovoltaics LEadership through high Concentration Technology, coordinated by COMPANIA ESPANOLA DE ALTA EFICIENCIA FOTOVOLTAICA BSQ SOLAR SL) reproduce an exact arithmetic match: the maximum EU grant ceiling of €1,633,601.38 equals the exact sum of net EU allocations across all 1 listed partner row(s) (€1,633,601.38, allocation gap €0.00). Live CORDIS verification confirms the grant is closed after completing its scheduled term with no termination flag. Headline ceilings represent maximum EU commitments rather than audited final cash disbursements.",
+    "limitations": "CORDIS publishes maximum EU grant ceilings and partner allocations for 683928, but does not disclose actual interim or final cash disbursements, national co-funding payouts, or internal financial audit statements."
+  },
+  "plain_english": {
+    "what_is_this": "A European small-business innovation project developing recovering Europe´s PHotovoltaics LEadership through high Concentration Technology.",
+    "whats_the_issue": "No discrepancy: the sole beneficiary match the €1.63 million maximum EU grant ceiling to the cent, and the grant is marked closed normally.",
+    "why_might_that_happen": "This is a clean-control check confirming the public partner table adds up exactly to the EU ceiling. Grant ceilings are maximum budgets, not final cash spent."
+  },
+  "sources": [
+    {
+      "url": "https://cordis.europa.eu/project/id/683928/en",
+      "title": "CORDIS Official Project Fact Sheet — REPHLECT (683928)",
+      "source_type": "official_eu",
+      "accessed_date": "2026-12-30"
+    }
+  ]
+}

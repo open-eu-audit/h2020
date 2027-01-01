@@ -1,0 +1,43 @@
+{
+  "schema_version": "1.0",
+  "grant_id": "700665",
+  "programme": "H2020",
+  "snapshot_date": "2026-12-29",
+  "submitted_at": "2026-12-30T00:20:14Z",
+  "contributor": {
+    "github_handle": "VektorError",
+    "submission_method": "manual_pr"
+  },
+  "ai": {
+    "brand": "google",
+    "model": "Gemini Pro",
+    "prompt_version": "1.0"
+  },
+  "math_check": {
+    "eu_grant_ceiling_eur": 4842819.47,
+    "sum_partner_allocations_eur": 4674935.19,
+    "allocation_gap_eur": 167884.28,
+    "partner_row_count": 15,
+    "verdict": "reproduced"
+  },
+  "assessment": {
+    "status": "unexplained_anomaly",
+    "category": "unexplained_allocation_gap",
+    "confidence": "high",
+    "summary": "Official EU CORDIS records for Horizon 2020 IA grant 700665 (CITADEL — Critical Infrastructure Protection using Adaptive MILS, coordinated by The Open Group Limited) reproduce an arithmetic allocation gap of €167,884.28: the maximum EU grant ceiling is €4,842,819.47, while net EU allocations across all 15 listed partner row(s) sum to €4,674,935.19. Public CORDIS records do not disclose how this €167,884.28 difference was reallocated, amended, or left unused. Crucially, €4,842,819.47 is a maximum EU grant ceiling, not confirmed cash disbursed.",
+    "limitations": "CORDIS publishes headline ceilings and partner rows for 700665, but does not disclose signed grant amendments, reallocation notices, or audited final EU cash disbursements."
+  },
+  "plain_english": {
+    "what_is_this": "A 15-partner European research project working on critical Infrastructure Protection using Adaptive MILS.",
+    "whats_the_issue": "Of the €4.84 million maximum EU grant ceiling, €167,884 is not assigned across the 15 listed partners.",
+    "why_might_that_happen": "Public EU records do not publish grant amendments showing whether the unassigned ceiling was redistributed, reduced, or left unused. A grant ceiling is a maximum budget, not cash spent."
+  },
+  "sources": [
+    {
+      "url": "https://cordis.europa.eu/project/id/700665/en",
+      "title": "CORDIS Official Project Fact Sheet — CITADEL (700665)",
+      "source_type": "official_eu",
+      "accessed_date": "2026-12-30"
+    }
+  ]
+}

@@ -1,0 +1,43 @@
+{
+  "schema_version": "1.0",
+  "grant_id": "810287",
+  "programme": "H2020",
+  "snapshot_date": "2026-12-29",
+  "submitted_at": "2026-12-30T00:20:14Z",
+  "contributor": {
+    "github_handle": "VektorError",
+    "submission_method": "manual_pr"
+  },
+  "ai": {
+    "brand": "google",
+    "model": "Gemini Pro",
+    "prompt_version": "1.0"
+  },
+  "math_check": {
+    "eu_grant_ceiling_eur": 8333331.0,
+    "sum_partner_allocations_eur": 5179476.31,
+    "allocation_gap_eur": 3153854.69,
+    "partner_row_count": 3,
+    "verdict": "reproduced"
+  },
+  "assessment": {
+    "status": "unexplained_anomaly",
+    "category": "unexplained_allocation_gap",
+    "confidence": "high",
+    "summary": "Official EU CORDIS records for Horizon 2020 ERC-SyG grant 810287 (BCLLatlas — Single-cell genomics to comprehensively understand healthy B-cell maturation and transformation to chronic lymphocytic leukemia, coordinated by CONSORCIO PARA LA EXPLOTACION DEL CENTRO NACIONAL DE ANALISIS GENOMICO) reproduce an arithmetic allocation gap of €3,153,854.69: the maximum EU grant ceiling is €8,333,331.00, while net EU allocations across all 3 listed partner row(s) sum to €5,179,476.31. Public CORDIS records do not disclose how this €3,153,854.69 difference was reallocated, amended, or left unused. Crucially, €8,333,331.00 is a maximum EU grant ceiling, not confirmed cash disbursed.",
+    "limitations": "CORDIS publishes headline ceilings and partner rows for 810287, but does not disclose signed grant amendments, reallocation notices, or audited final EU cash disbursements."
+  },
+  "plain_english": {
+    "what_is_this": "A frontier European research project investigating single-cell genomics to comprehensively understand healthy B-cell maturation and transformation to chronic lymphocytic leukemia.",
+    "whats_the_issue": "Of the €8.33 million maximum EU grant ceiling, €3.15 million is not assigned across the 3 listed partners.",
+    "why_might_that_happen": "Public EU records do not publish grant amendments showing whether the unassigned ceiling was redistributed, reduced, or left unused. A grant ceiling is a maximum budget, not cash spent."
+  },
+  "sources": [
+    {
+      "url": "https://cordis.europa.eu/project/id/810287/en",
+      "title": "CORDIS Official Project Fact Sheet — BCLLatlas (810287)",
+      "source_type": "official_eu",
+      "accessed_date": "2026-12-30"
+    }
+  ]
+}

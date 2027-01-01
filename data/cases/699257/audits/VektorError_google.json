@@ -1,0 +1,43 @@
+{
+  "schema_version": "1.0",
+  "grant_id": "699257",
+  "programme": "H2020",
+  "snapshot_date": "2026-12-29",
+  "submitted_at": "2026-12-30T11:49:45Z",
+  "contributor": {
+    "github_handle": "VektorError",
+    "submission_method": "manual_pr"
+  },
+  "ai": {
+    "brand": "google",
+    "model": "Gemini Pro",
+    "prompt_version": "1.0"
+  },
+  "math_check": {
+    "eu_grant_ceiling_eur": 850000.0,
+    "sum_partner_allocations_eur": 850000.0,
+    "allocation_gap_eur": 0.0,
+    "partner_row_count": 1,
+    "verdict": "reproduced"
+  },
+  "assessment": {
+    "status": "explained",
+    "category": "clean_match",
+    "confidence": "high",
+    "summary": "Official EU CORDIS records for Horizon 2020 CSA grant 699257 (ERC-EuropePMC-2015 — Support to the Europe PMC initiative – Co-funding grant for the 2016-2021 period, coordinated by THE WELLCOME TRUST LIMITED) reproduce an exact arithmetic match: the maximum EU grant ceiling of €850,000.00 equals the exact sum of net EU allocations across all 1 listed partner row(s) (€850,000.00, allocation gap €0.00). Live CORDIS verification confirms the grant is closed after completing its scheduled term with no termination flag. Headline ceilings represent maximum EU commitments rather than audited final cash disbursements.",
+    "limitations": "CORDIS publishes maximum EU grant ceilings and partner allocations for 699257, but does not disclose actual interim or final cash disbursements, national co-funding payouts, or internal financial audit statements."
+  },
+  "plain_english": {
+    "what_is_this": "A European research project focused on support to the Europe PMC initiative – Co-funding grant for the 2016-2021 period.",
+    "whats_the_issue": "No discrepancy: the sole beneficiary match the €850,000 maximum EU grant ceiling to the cent, and the grant is marked closed normally.",
+    "why_might_that_happen": "This is a clean-control check confirming the public partner table adds up exactly to the EU ceiling. Grant ceilings are maximum budgets, not final cash spent."
+  },
+  "sources": [
+    {
+      "url": "https://cordis.europa.eu/project/id/699257/en",
+      "title": "CORDIS Official Project Fact Sheet — ERC-EuropePMC-2015 (699257)",
+      "source_type": "official_eu",
+      "accessed_date": "2026-12-30"
+    }
+  ]
+}

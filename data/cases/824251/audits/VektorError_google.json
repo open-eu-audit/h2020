@@ -1,0 +1,43 @@
+{
+  "schema_version": "1.0",
+  "grant_id": "824251",
+  "programme": "H2020",
+  "snapshot_date": "2026-12-29",
+  "submitted_at": "2026-12-30T00:20:14Z",
+  "contributor": {
+    "github_handle": "VektorError",
+    "submission_method": "manual_pr"
+  },
+  "ai": {
+    "brand": "google",
+    "model": "Gemini Pro",
+    "prompt_version": "1.0"
+  },
+  "math_check": {
+    "eu_grant_ceiling_eur": 3000000.0,
+    "sum_partner_allocations_eur": 2904101.4,
+    "allocation_gap_eur": 95898.6,
+    "partner_row_count": 24,
+    "verdict": "reproduced"
+  },
+  "assessment": {
+    "status": "unexplained_anomaly",
+    "category": "unexplained_allocation_gap",
+    "confidence": "high",
+    "summary": "Official EU CORDIS records for Horizon 2020 CSA grant 824251 (ARCADE — Aligning Research & Innovation for Connected and Automated Driving in Europe, coordinated by EUROPEAN ROAD TRANSPORT TELEMATICS IMPLEMENTATION COORDINATION ORGANISATION - INTELLIGENT TRANSPORT SYSTEMS & SERVICES EUROPE) reproduce an arithmetic allocation gap of €95,898.60: the maximum EU grant ceiling is €3,000,000.00, while net EU allocations across all 24 listed partner row(s) sum to €2,904,101.40. Public CORDIS records do not disclose how this €95,898.60 difference was reallocated, amended, or left unused. Crucially, €3,000,000.00 is a maximum EU grant ceiling, not confirmed cash disbursed.",
+    "limitations": "CORDIS publishes headline ceilings and partner rows for 824251, but does not disclose signed grant amendments, reallocation notices, or audited final EU cash disbursements."
+  },
+  "plain_english": {
+    "what_is_this": "A 24-partner European research project working on aligning Research & Innovation for Connected and Automated Driving in Europe.",
+    "whats_the_issue": "Of the €3.00 million maximum EU grant ceiling, €95,899 is not assigned across the 24 listed partners.",
+    "why_might_that_happen": "Public EU records do not publish grant amendments showing whether the unassigned ceiling was redistributed, reduced, or left unused. A grant ceiling is a maximum budget, not cash spent."
+  },
+  "sources": [
+    {
+      "url": "https://cordis.europa.eu/project/id/824251/en",
+      "title": "CORDIS Official Project Fact Sheet — ARCADE (824251)",
+      "source_type": "official_eu",
+      "accessed_date": "2026-12-30"
+    }
+  ]
+}

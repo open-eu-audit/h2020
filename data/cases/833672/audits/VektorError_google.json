@@ -1,0 +1,43 @@
+{
+  "schema_version": "1.0",
+  "grant_id": "833672",
+  "programme": "H2020",
+  "snapshot_date": "2026-12-29",
+  "submitted_at": "2026-12-30T00:38:45Z",
+  "contributor": {
+    "github_handle": "VektorError",
+    "submission_method": "manual_pr"
+  },
+  "ai": {
+    "brand": "google",
+    "model": "Gemini Pro",
+    "prompt_version": "1.0"
+  },
+  "math_check": {
+    "eu_grant_ceiling_eur": 5059843.75,
+    "sum_partner_allocations_eur": 5059843.75,
+    "allocation_gap_eur": 0.0,
+    "partner_row_count": 13,
+    "verdict": "reproduced"
+  },
+  "assessment": {
+    "status": "explained",
+    "category": "clean_match",
+    "confidence": "high",
+    "summary": "Official EU CORDIS records for Horizon 2020 RIA grant 833672 (SHOTPROS — SHOTPROS: A HUMAN FACTORS BASED (VR) TRAINING FRAMEWORK FOR DECISION-MAKING AND ACTING CAPABILITIES UNDER STRESS AND IN HIGH-RISK SITUATIONS FOR EUROPEAN LEAS, coordinated by Usecon gmbh) reproduce an exact arithmetic match: the maximum EU grant ceiling of €5,059,843.75 equals the exact sum of net EU allocations across all 13 listed partner row(s) (€5,059,843.75, allocation gap €0.00). Live CORDIS verification confirms the grant is closed after completing its scheduled term with no termination flag. Headline ceilings represent maximum EU commitments rather than audited final cash disbursements.",
+    "limitations": "CORDIS publishes maximum EU grant ceilings and partner allocations for 833672, but does not disclose actual interim or final cash disbursements, national co-funding payouts, or internal financial audit statements."
+  },
+  "plain_english": {
+    "what_is_this": "A 13-partner European research project working on a human factors based training framework for decision-making and acting capabilities under stress and in high-risk situations for european leas.",
+    "whats_the_issue": "No discrepancy: all 13 listed partner allocations match the €5.06 million maximum EU grant ceiling to the cent, and the grant is marked closed normally.",
+    "why_might_that_happen": "This is a clean-control check confirming the public partner table adds up exactly to the EU ceiling. Grant ceilings are maximum budgets, not final cash spent."
+  },
+  "sources": [
+    {
+      "url": "https://cordis.europa.eu/project/id/833672/en",
+      "title": "CORDIS Official Project Fact Sheet — SHOTPROS (833672)",
+      "source_type": "official_eu",
+      "accessed_date": "2026-12-30"
+    }
+  ]
+}

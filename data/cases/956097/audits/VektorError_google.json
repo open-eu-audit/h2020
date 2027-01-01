@@ -1,0 +1,43 @@
+{
+  "schema_version": "1.0",
+  "grant_id": "956097",
+  "programme": "H2020",
+  "snapshot_date": "2026-12-29",
+  "submitted_at": "2026-12-30T10:15:08Z",
+  "contributor": {
+    "github_handle": "VektorError",
+    "submission_method": "manual_pr"
+  },
+  "ai": {
+    "brand": "google",
+    "model": "Gemini Pro",
+    "prompt_version": "1.0"
+  },
+  "math_check": {
+    "eu_grant_ceiling_eur": 3294916.92,
+    "sum_partner_allocations_eur": 3294916.92,
+    "allocation_gap_eur": 0.0,
+    "partner_row_count": 9,
+    "verdict": "reproduced"
+  },
+  "assessment": {
+    "status": "explained",
+    "category": "clean_match",
+    "confidence": "high",
+    "summary": "Official EU CORDIS records for Horizon 2020 MSCA-ITN grant 956097 (SIMPPER_MedDev — Surface Integrity for Micro/Nano Processing of Polymers: A European Research Training Network for High-Performance Medical Devices, coordinated by UNIVERSITY COLLEGE DUBLIN, NATIONAL UNIVERSITY OF IRELAND, DUBLIN) reproduce an exact arithmetic match: the maximum EU grant ceiling of €3,294,916.92 equals the exact sum of net EU allocations across all 9 listed partner row(s) (€3,294,916.92, allocation gap €0.00). Live CORDIS verification confirms the grant is closed after completing its scheduled term with no termination flag. The partner table includes 1 ended participation entry/entries, with all remaining partner allocations reconciling exactly to the headline ceiling. Headline ceilings represent maximum EU commitments rather than audited final cash disbursements.",
+    "limitations": "CORDIS publishes maximum EU grant ceilings and partner allocations for 956097, but does not disclose actual interim or final cash disbursements, national co-funding payouts, or internal financial audit statements."
+  },
+  "plain_english": {
+    "what_is_this": "A 9-partner European research training network studying surface Integrity for Micro/Nano Processing of Polymers: A European Research Training Network for High-Performance Medical Devices.",
+    "whats_the_issue": "No discrepancy: all 9 listed partner allocations match the €3.29 million maximum EU grant ceiling to the cent, and the grant is marked closed normally.",
+    "why_might_that_happen": "This is a clean-control check confirming the public partner table adds up exactly to the EU ceiling. Grant ceilings are maximum budgets, not final cash spent."
+  },
+  "sources": [
+    {
+      "url": "https://cordis.europa.eu/project/id/956097/en",
+      "title": "CORDIS Official Project Fact Sheet — SIMPPER_MedDev (956097)",
+      "source_type": "official_eu",
+      "accessed_date": "2026-12-30"
+    }
+  ]
+}

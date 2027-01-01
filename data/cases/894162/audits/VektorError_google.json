@@ -1,0 +1,43 @@
+{
+  "schema_version": "1.0",
+  "grant_id": "894162",
+  "programme": "H2020",
+  "snapshot_date": "2026-12-29",
+  "submitted_at": "2026-12-30T11:49:45Z",
+  "contributor": {
+    "github_handle": "VektorError",
+    "submission_method": "manual_pr"
+  },
+  "ai": {
+    "brand": "google",
+    "model": "Gemini Pro",
+    "prompt_version": "1.0"
+  },
+  "math_check": {
+    "eu_grant_ceiling_eur": 996505.0,
+    "sum_partner_allocations_eur": 996505.0,
+    "allocation_gap_eur": 0.0,
+    "partner_row_count": 7,
+    "verdict": "reproduced"
+  },
+  "assessment": {
+    "status": "explained",
+    "category": "clean_match",
+    "confidence": "high",
+    "summary": "Official EU CORDIS records for Horizon 2020 RIA grant 894162 (AICHAIN — A platform for privacy-preserving Federated Machine Learning using Blockchain to enable Operational Improvements in ATM, coordinated by SITA EWAS APPLICATION SERVICES SL) reproduce an exact arithmetic match: the maximum EU grant ceiling of €996,505.00 equals the exact sum of net EU allocations across all 7 listed partner row(s) (€996,505.00, allocation gap €0.00). Live CORDIS verification confirms the grant is closed after completing its scheduled term with no termination flag. Headline ceilings represent maximum EU commitments rather than audited final cash disbursements.",
+    "limitations": "CORDIS publishes maximum EU grant ceilings and partner allocations for 894162, but does not disclose actual interim or final cash disbursements, national co-funding payouts, or internal financial audit statements."
+  },
+  "plain_english": {
+    "what_is_this": "A 7-partner European research project working on A platform for privacy-preserving Federated Machine Learning using Blockchain to enable Operational Improvements in ATM.",
+    "whats_the_issue": "No discrepancy: all 7 listed partner allocations match the €996,505 maximum EU grant ceiling to the cent, and the grant is marked closed normally.",
+    "why_might_that_happen": "This is a clean-control check confirming the public partner table adds up exactly to the EU ceiling. Grant ceilings are maximum budgets, not final cash spent."
+  },
+  "sources": [
+    {
+      "url": "https://cordis.europa.eu/project/id/894162/en",
+      "title": "CORDIS Official Project Fact Sheet — AICHAIN (894162)",
+      "source_type": "official_eu",
+      "accessed_date": "2026-12-30"
+    }
+  ]
+}

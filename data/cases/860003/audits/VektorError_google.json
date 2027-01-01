@@ -1,0 +1,43 @@
+{
+  "schema_version": "1.0",
+  "grant_id": "860003",
+  "programme": "H2020",
+  "snapshot_date": "2026-12-29",
+  "submitted_at": "2026-12-30T00:20:14Z",
+  "contributor": {
+    "github_handle": "VektorError",
+    "submission_method": "manual_pr"
+  },
+  "ai": {
+    "brand": "google",
+    "model": "Gemini Pro",
+    "prompt_version": "1.0"
+  },
+  "math_check": {
+    "eu_grant_ceiling_eur": 4004719.36,
+    "sum_partner_allocations_eur": 3812882.77,
+    "allocation_gap_eur": 191836.59,
+    "partner_row_count": 12,
+    "verdict": "reproduced"
+  },
+  "assessment": {
+    "status": "unexplained_anomaly",
+    "category": "unexplained_allocation_gap",
+    "confidence": "high",
+    "summary": "Official EU CORDIS records for Horizon 2020 MSCA-ITN grant 860003 (INsTRuCT — INnovative Training in Myeloid Regulatory Cell Therapy, coordinated by KLINIKUM DER UNIVERSITAET REGENSBURG) reproduce an arithmetic allocation gap of €191,836.59: the maximum EU grant ceiling is €4,004,719.36, while net EU allocations across all 12 listed partner row(s) sum to €3,812,882.77. Public CORDIS records do not disclose how this €191,836.59 difference was reallocated, amended, or left unused. Crucially, €4,004,719.36 is a maximum EU grant ceiling, not confirmed cash disbursed.",
+    "limitations": "CORDIS publishes headline ceilings and partner rows for 860003, but does not disclose signed grant amendments, reallocation notices, or audited final EU cash disbursements."
+  },
+  "plain_english": {
+    "what_is_this": "A 12-partner European research training network studying INnovative Training in Myeloid Regulatory Cell Therapy.",
+    "whats_the_issue": "Of the €4.00 million maximum EU grant ceiling, €191,837 is not assigned across the 12 listed partners.",
+    "why_might_that_happen": "Public EU records do not publish grant amendments showing whether the unassigned ceiling was redistributed, reduced, or left unused. A grant ceiling is a maximum budget, not cash spent."
+  },
+  "sources": [
+    {
+      "url": "https://cordis.europa.eu/project/id/860003/en",
+      "title": "CORDIS Official Project Fact Sheet — INsTRuCT (860003)",
+      "source_type": "official_eu",
+      "accessed_date": "2026-12-30"
+    }
+  ]
+}

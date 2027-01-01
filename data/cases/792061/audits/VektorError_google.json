@@ -1,0 +1,43 @@
+{
+  "schema_version": "1.0",
+  "grant_id": "792061",
+  "programme": "H2020",
+  "snapshot_date": "2026-12-29",
+  "submitted_at": "2026-12-30T00:20:14Z",
+  "contributor": {
+    "github_handle": "VektorError",
+    "submission_method": "manual_pr"
+  },
+  "ai": {
+    "brand": "google",
+    "model": "Gemini Pro",
+    "prompt_version": "1.0"
+  },
+  "math_check": {
+    "eu_grant_ceiling_eur": 20959745.12,
+    "sum_partner_allocations_eur": 20836707.26,
+    "allocation_gap_eur": 123037.86,
+    "partner_row_count": 9,
+    "verdict": "reproduced"
+  },
+  "assessment": {
+    "status": "unexplained_anomaly",
+    "category": "unexplained_allocation_gap",
+    "confidence": "high",
+    "summary": "Official EU CORDIS records for Horizon 2020 IA grant 792061 (SWEETWOODS — Production and deploying of high purity lignin and affordable platform chemicals through wood-based sugars, coordinated by FIBENOL IMAVERE OU) reproduce an arithmetic allocation gap of €123,037.86: the maximum EU grant ceiling is €20,959,745.12, while net EU allocations across all 9 listed partner row(s) sum to €20,836,707.26. Public CORDIS records do not disclose how this €123,037.86 difference was reallocated, amended, or left unused. Crucially, €20,959,745.12 is a maximum EU grant ceiling, not confirmed cash disbursed.",
+    "limitations": "CORDIS publishes headline ceilings and partner rows for 792061, but does not disclose signed grant amendments, reallocation notices, or audited final EU cash disbursements."
+  },
+  "plain_english": {
+    "what_is_this": "A 9-partner European research project working on production and deploying of high purity lignin and affordable platform chemicals through wood-based sugars.",
+    "whats_the_issue": "Of the €20.96 million maximum EU grant ceiling, €123,038 is not assigned across the 9 listed partners.",
+    "why_might_that_happen": "Public EU records do not publish grant amendments showing whether the unassigned ceiling was redistributed, reduced, or left unused. A grant ceiling is a maximum budget, not cash spent."
+  },
+  "sources": [
+    {
+      "url": "https://cordis.europa.eu/project/id/792061/en",
+      "title": "CORDIS Official Project Fact Sheet — SWEETWOODS (792061)",
+      "source_type": "official_eu",
+      "accessed_date": "2026-12-30"
+    }
+  ]
+}

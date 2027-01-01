@@ -1,0 +1,43 @@
+{
+  "schema_version": "1.0",
+  "grant_id": "722634",
+  "programme": "H2020",
+  "snapshot_date": "2026-12-29",
+  "submitted_at": "2026-12-30T10:15:08Z",
+  "contributor": {
+    "github_handle": "VektorError",
+    "submission_method": "manual_pr"
+  },
+  "ai": {
+    "brand": "google",
+    "model": "Gemini Pro",
+    "prompt_version": "1.0"
+  },
+  "math_check": {
+    "eu_grant_ceiling_eur": 3974594.76,
+    "sum_partner_allocations_eur": 3974594.76,
+    "allocation_gap_eur": 0.0,
+    "partner_row_count": 13,
+    "verdict": "reproduced"
+  },
+  "assessment": {
+    "status": "explained",
+    "category": "clean_match",
+    "confidence": "high",
+    "summary": "Official EU CORDIS records for Horizon 2020 MSCA-ITN-ETN grant 722634 (PROTECTED — PROTECTion against Endocrine Disruptors; Detection, mixtures, health effects, risk assessment and communication., coordinated by THE QUEEN'S UNIVERSITY OF BELFAST) reproduce an exact arithmetic match: the maximum EU grant ceiling of €3,974,594.76 equals the exact sum of net EU allocations across all 13 listed partner row(s) (€3,974,594.76, allocation gap €0.00). Live CORDIS verification confirms the grant is closed after completing its scheduled term with no termination flag. Headline ceilings represent maximum EU commitments rather than audited final cash disbursements.",
+    "limitations": "CORDIS publishes maximum EU grant ceilings and partner allocations for 722634, but does not disclose actual interim or final cash disbursements, national co-funding payouts, or internal financial audit statements."
+  },
+  "plain_english": {
+    "what_is_this": "A 13-partner European research training network studying PROTECTion against Endocrine Disruptors; Detection, mixtures, health effects, risk assessment and communication.",
+    "whats_the_issue": "No discrepancy: all 13 listed partner allocations match the €3.97 million maximum EU grant ceiling to the cent, and the grant is marked closed normally.",
+    "why_might_that_happen": "This is a clean-control check confirming the public partner table adds up exactly to the EU ceiling. Grant ceilings are maximum budgets, not final cash spent."
+  },
+  "sources": [
+    {
+      "url": "https://cordis.europa.eu/project/id/722634/en",
+      "title": "CORDIS Official Project Fact Sheet — PROTECTED (722634)",
+      "source_type": "official_eu",
+      "accessed_date": "2026-12-30"
+    }
+  ]
+}

@@ -1,0 +1,43 @@
+{
+  "schema_version": "1.0",
+  "grant_id": "101017207",
+  "programme": "H2020",
+  "snapshot_date": "2026-12-29",
+  "submitted_at": "2026-12-30T00:20:14Z",
+  "contributor": {
+    "github_handle": "VektorError",
+    "submission_method": "manual_pr"
+  },
+  "ai": {
+    "brand": "google",
+    "model": "Gemini Pro",
+    "prompt_version": "1.0"
+  },
+  "math_check": {
+    "eu_grant_ceiling_eur": 6997706.0,
+    "sum_partner_allocations_eur": 6993409.45,
+    "allocation_gap_eur": 4296.55,
+    "partner_row_count": 27,
+    "verdict": "reproduced"
+  },
+  "assessment": {
+    "status": "unexplained_anomaly",
+    "category": "unexplained_allocation_gap",
+    "confidence": "high",
+    "summary": "Official EU CORDIS records for Horizon 2020 RIA grant 101017207 (DICE — Data Infrastructure Capacity for EOSC, coordinated by CINECA CONSORZIO INTERUNIVERSITARIO) reproduce an arithmetic allocation gap of €4,296.55: the maximum EU grant ceiling is €6,997,706.00, while net EU allocations across all 27 listed partner row(s) sum to €6,993,409.45. Public CORDIS records do not disclose how this €4,296.55 difference was reallocated, amended, or left unused. Crucially, €6,997,706.00 is a maximum EU grant ceiling, not confirmed cash disbursed.",
+    "limitations": "CORDIS publishes headline ceilings and partner rows for 101017207, but does not disclose signed grant amendments, reallocation notices, or audited final EU cash disbursements."
+  },
+  "plain_english": {
+    "what_is_this": "A 27-partner European research project working on data Infrastructure Capacity for EOSC.",
+    "whats_the_issue": "Of the €7.00 million maximum EU grant ceiling, €4,297 is not assigned across the 27 listed partners.",
+    "why_might_that_happen": "Public EU records do not publish grant amendments showing whether the unassigned ceiling was redistributed, reduced, or left unused. A grant ceiling is a maximum budget, not cash spent."
+  },
+  "sources": [
+    {
+      "url": "https://cordis.europa.eu/project/id/101017207/en",
+      "title": "CORDIS Official Project Fact Sheet — DICE (101017207)",
+      "source_type": "official_eu",
+      "accessed_date": "2026-12-30"
+    }
+  ]
+}

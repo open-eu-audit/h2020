@@ -1,0 +1,43 @@
+{
+  "schema_version": "1.0",
+  "grant_id": "116019",
+  "programme": "H2020",
+  "snapshot_date": "2026-12-29",
+  "submitted_at": "2026-12-30T00:38:45Z",
+  "contributor": {
+    "github_handle": "VektorError",
+    "submission_method": "manual_pr"
+  },
+  "ai": {
+    "brand": "google",
+    "model": "Gemini Pro",
+    "prompt_version": "1.0"
+  },
+  "math_check": {
+    "eu_grant_ceiling_eur": 14498125.0,
+    "sum_partner_allocations_eur": 14498125.0,
+    "allocation_gap_eur": 0.0,
+    "partner_row_count": 19,
+    "verdict": "reproduced"
+  },
+  "assessment": {
+    "status": "explained",
+    "category": "clean_match",
+    "confidence": "high",
+    "summary": "Official EU CORDIS records for Horizon 2020 RIA grant 116019 (RESCEU — REspiratory Syncytial virus Consortium in EUrope - Sofia ref.: 116019, coordinated by THE UNIVERSITY OF EDINBURGH) reproduce an exact arithmetic match: the maximum EU grant ceiling of €14,498,125.00 equals the exact sum of net EU allocations across all 19 listed partner row(s) (€14,498,125.00, allocation gap €0.00). Live CORDIS verification confirms the grant is closed after completing its scheduled term with no termination flag. The partner table includes 1 ended participation entry/entries, with all remaining partner allocations reconciling exactly to the headline ceiling. Headline ceilings represent maximum EU commitments rather than audited final cash disbursements.",
+    "limitations": "CORDIS publishes maximum EU grant ceilings and partner allocations for 116019, but does not disclose actual interim or final cash disbursements, national co-funding payouts, or internal financial audit statements."
+  },
+  "plain_english": {
+    "what_is_this": "A 19-partner European research project working on REspiratory Syncytial virus Consortium in EUrope - Sofia ref.: 116019.",
+    "whats_the_issue": "No discrepancy: all 19 listed partner allocations match the €14.50 million maximum EU grant ceiling to the cent, and the grant is marked closed normally.",
+    "why_might_that_happen": "This is a clean-control check confirming the public partner table adds up exactly to the EU ceiling. Grant ceilings are maximum budgets, not final cash spent."
+  },
+  "sources": [
+    {
+      "url": "https://cordis.europa.eu/project/id/116019/en",
+      "title": "CORDIS Official Project Fact Sheet — RESCEU (116019)",
+      "source_type": "official_eu",
+      "accessed_date": "2026-12-30"
+    }
+  ]
+}

@@ -1,0 +1,43 @@
+{
+  "schema_version": "1.0",
+  "grant_id": "887648",
+  "programme": "H2020",
+  "snapshot_date": "2026-12-29",
+  "submitted_at": "2026-12-30T00:20:14Z",
+  "contributor": {
+    "github_handle": "VektorError",
+    "submission_method": "manual_pr"
+  },
+  "ai": {
+    "brand": "google",
+    "model": "Gemini Pro",
+    "prompt_version": "1.0"
+  },
+  "math_check": {
+    "eu_grant_ceiling_eur": 4399362.59,
+    "sum_partner_allocations_eur": 4395588.28,
+    "allocation_gap_eur": 3774.31,
+    "partner_row_count": 17,
+    "verdict": "reproduced"
+  },
+  "assessment": {
+    "status": "unexplained_anomaly",
+    "category": "unexplained_allocation_gap",
+    "confidence": "high",
+    "summary": "Official EU CORDIS records for Horizon 2020 RIA grant 887648 (RECOVER — Development of innovative biotic symbiosis for plastic biodegradation and synthesis to solve their end of life challenges in the agriculture and food industries, coordinated by UNIVERSIDAD DE ALMERIA) reproduce an arithmetic allocation gap of €3,774.31: the maximum EU grant ceiling is €4,399,362.59, while net EU allocations across all 17 listed partner row(s) sum to €4,395,588.28. Public CORDIS records do not disclose how this €3,774.31 difference was reallocated, amended, or left unused. Crucially, €4,399,362.59 is a maximum EU grant ceiling, not confirmed cash disbursed.",
+    "limitations": "CORDIS publishes headline ceilings and partner rows for 887648, but does not disclose signed grant amendments, reallocation notices, or audited final EU cash disbursements."
+  },
+  "plain_english": {
+    "what_is_this": "A 17-partner European research project working on development of innovative biotic symbiosis for plastic biodegradation and synthesis to solve their end of life challenges in the agriculture and food industries.",
+    "whats_the_issue": "Of the €4.40 million maximum EU grant ceiling, €3,774 is not assigned across the 17 listed partners.",
+    "why_might_that_happen": "Public EU records do not publish grant amendments showing whether the unassigned ceiling was redistributed, reduced, or left unused. A grant ceiling is a maximum budget, not cash spent."
+  },
+  "sources": [
+    {
+      "url": "https://cordis.europa.eu/project/id/887648/en",
+      "title": "CORDIS Official Project Fact Sheet — RECOVER (887648)",
+      "source_type": "official_eu",
+      "accessed_date": "2026-12-30"
+    }
+  ]
+}

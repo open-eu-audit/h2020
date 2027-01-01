@@ -1,0 +1,43 @@
+{
+  "schema_version": "1.0",
+  "grant_id": "101017186",
+  "programme": "H2020",
+  "snapshot_date": "2026-12-29",
+  "submitted_at": "2026-12-30T10:15:08Z",
+  "contributor": {
+    "github_handle": "VektorError",
+    "submission_method": "manual_pr"
+  },
+  "ai": {
+    "brand": "google",
+    "model": "Gemini Pro",
+    "prompt_version": "1.0"
+  },
+  "math_check": {
+    "eu_grant_ceiling_eur": 4036408.75,
+    "sum_partner_allocations_eur": 4036408.75,
+    "allocation_gap_eur": 0.0,
+    "partner_row_count": 7,
+    "verdict": "reproduced"
+  },
+  "assessment": {
+    "status": "explained",
+    "category": "clean_match",
+    "confidence": "high",
+    "summary": "Official EU CORDIS records for Horizon 2020 IA grant 101017186 (AEOLUS — An Affordable, miniaturisEd, clOud-connected system powered by deep Learning algorithms for comprehensive air qUality measurements based on highly integrated mid-IR photonic, coordinated by EREVNITIKO PANEPISTIMIAKO INSTITOUTO SYSTIMATON EPIKOINONION KAI YPOLOGISTON) reproduce an exact arithmetic match: the maximum EU grant ceiling of €4,036,408.75 equals the exact sum of net EU allocations across all 7 listed partner row(s) (€4,036,408.75, allocation gap €0.00). Live CORDIS verification confirms the grant is closed after completing its scheduled term with no termination flag. Headline ceilings represent maximum EU commitments rather than audited final cash disbursements.",
+    "limitations": "CORDIS publishes maximum EU grant ceilings and partner allocations for 101017186, but does not disclose actual interim or final cash disbursements, national co-funding payouts, or internal financial audit statements."
+  },
+  "plain_english": {
+    "what_is_this": "A 7-partner European research project working on an Affordable, miniaturisEd, clOud-connected system powered by deep Learning algorithms for comprehensive air qUality measurements based on highly integrated mid-IR photonic.",
+    "whats_the_issue": "No discrepancy: all 7 listed partner allocations match the €4.04 million maximum EU grant ceiling to the cent, and the grant is marked closed normally.",
+    "why_might_that_happen": "This is a clean-control check confirming the public partner table adds up exactly to the EU ceiling. Grant ceilings are maximum budgets, not final cash spent."
+  },
+  "sources": [
+    {
+      "url": "https://cordis.europa.eu/project/id/101017186/en",
+      "title": "CORDIS Official Project Fact Sheet — AEOLUS (101017186)",
+      "source_type": "official_eu",
+      "accessed_date": "2026-12-30"
+    }
+  ]
+}

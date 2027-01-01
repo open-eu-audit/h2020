@@ -1,0 +1,43 @@
+{
+  "schema_version": "1.0",
+  "grant_id": "770064",
+  "programme": "H2020",
+  "snapshot_date": "2026-12-29",
+  "submitted_at": "2026-12-30T11:49:45Z",
+  "contributor": {
+    "github_handle": "VektorError",
+    "submission_method": "manual_pr"
+  },
+  "ai": {
+    "brand": "google",
+    "model": "Gemini Pro",
+    "prompt_version": "1.0"
+  },
+  "math_check": {
+    "eu_grant_ceiling_eur": 1275562.5,
+    "sum_partner_allocations_eur": 1275562.5,
+    "allocation_gap_eur": 0.0,
+    "partner_row_count": 5,
+    "verdict": "reproduced"
+  },
+  "assessment": {
+    "status": "explained",
+    "category": "clean_match",
+    "confidence": "high",
+    "summary": "Official EU CORDIS records for Horizon 2020 CSA grant 770064 (DocksTheFuture — Developing the methodology for a coordinated approach to the clustering, monitoring and evaluation of results of actions under the Ports of the Future topic, coordinated by CIRCLE SPA) reproduce an exact arithmetic match: the maximum EU grant ceiling of €1,275,562.50 equals the exact sum of net EU allocations across all 5 listed partner row(s) (€1,275,562.50, allocation gap €0.00). Live CORDIS verification confirms the grant is closed after completing its scheduled term with no termination flag. Headline ceilings represent maximum EU commitments rather than audited final cash disbursements.",
+    "limitations": "CORDIS publishes maximum EU grant ceilings and partner allocations for 770064, but does not disclose actual interim or final cash disbursements, national co-funding payouts, or internal financial audit statements."
+  },
+  "plain_english": {
+    "what_is_this": "A 5-partner European research project working on developing the methodology for a coordinated approach to the clustering, monitoring and evaluation of results of actions under the Ports of the Future topic.",
+    "whats_the_issue": "No discrepancy: all 5 listed partner allocations match the €1.28 million maximum EU grant ceiling to the cent, and the grant is marked closed normally.",
+    "why_might_that_happen": "This is a clean-control check confirming the public partner table adds up exactly to the EU ceiling. Grant ceilings are maximum budgets, not final cash spent."
+  },
+  "sources": [
+    {
+      "url": "https://cordis.europa.eu/project/id/770064/en",
+      "title": "CORDIS Official Project Fact Sheet — DocksTheFuture (770064)",
+      "source_type": "official_eu",
+      "accessed_date": "2026-12-30"
+    }
+  ]
+}

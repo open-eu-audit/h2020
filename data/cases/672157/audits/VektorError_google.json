@@ -1,0 +1,43 @@
+{
+  "schema_version": "1.0",
+  "grant_id": "672157",
+  "programme": "H2020",
+  "snapshot_date": "2026-12-29",
+  "submitted_at": "2026-12-30T13:00:49Z",
+  "contributor": {
+    "github_handle": "VektorError",
+    "submission_method": "manual_pr"
+  },
+  "ai": {
+    "brand": "google",
+    "model": "Gemini Pro",
+    "prompt_version": "1.0"
+  },
+  "math_check": {
+    "eu_grant_ceiling_eur": 125885.76,
+    "sum_partner_allocations_eur": 125885.76,
+    "allocation_gap_eur": 0.0,
+    "partner_row_count": 4,
+    "verdict": "reproduced"
+  },
+  "assessment": {
+    "status": "explained",
+    "category": "clean_match",
+    "confidence": "high",
+    "summary": "Official EU CORDIS records for Horizon 2020 CSA grant 672157 (Innosupport — Innovation Management Support for SMEs, coordinated by IMG INNOVATIONS MANAGEMENT GMBH) reproduce an exact arithmetic match: the maximum EU grant ceiling of €125,885.76 equals the exact sum of net EU allocations across all 4 listed partner row(s) (€125,885.76, allocation gap €0.00). Live CORDIS verification confirms the grant is closed after completing its scheduled term with no termination flag. Headline ceilings represent maximum EU commitments rather than audited final cash disbursements.",
+    "limitations": "CORDIS publishes maximum EU grant ceilings and partner allocations for 672157, but does not disclose actual interim or final cash disbursements, national co-funding payouts, or internal financial audit statements."
+  },
+  "plain_english": {
+    "what_is_this": "A 4-partner European research project working on innovation Management Support for SMEs.",
+    "whats_the_issue": "No discrepancy: all 4 listed partner allocations match the €125,886 maximum EU grant ceiling to the cent, and the grant is marked closed normally.",
+    "why_might_that_happen": "This is a clean-control check confirming the public partner table adds up exactly to the EU ceiling. Grant ceilings are maximum budgets, not final cash spent."
+  },
+  "sources": [
+    {
+      "url": "https://cordis.europa.eu/project/id/672157/en",
+      "title": "CORDIS Official Project Fact Sheet — Innosupport (672157)",
+      "source_type": "official_eu",
+      "accessed_date": "2026-12-30"
+    }
+  ]
+}

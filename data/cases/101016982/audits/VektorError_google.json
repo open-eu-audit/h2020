@@ -1,0 +1,43 @@
+{
+  "schema_version": "1.0",
+  "grant_id": "101016982",
+  "programme": "H2020",
+  "snapshot_date": "2026-12-29",
+  "submitted_at": "2026-12-30T00:20:14Z",
+  "contributor": {
+    "github_handle": "VektorError",
+    "submission_method": "manual_pr"
+  },
+  "ai": {
+    "brand": "google",
+    "model": "Gemini Pro",
+    "prompt_version": "1.0"
+  },
+  "math_check": {
+    "eu_grant_ceiling_eur": 3991591.25,
+    "sum_partner_allocations_eur": 3870910.19,
+    "allocation_gap_eur": 120681.06,
+    "partner_row_count": 13,
+    "verdict": "reproduced"
+  },
+  "assessment": {
+    "status": "unexplained_anomaly",
+    "category": "unexplained_allocation_gap",
+    "confidence": "high",
+    "summary": "Official EU CORDIS records for Horizon 2020 RIA grant 101016982 (EASIER — Intelligent Automatic Sign Language Translation, coordinated by MARTEL GMBH) reproduce an arithmetic allocation gap of €120,681.06: the maximum EU grant ceiling is €3,991,591.25, while net EU allocations across all 13 listed partner row(s) sum to €3,870,910.19. Public CORDIS records do not disclose how this €120,681.06 difference was reallocated, amended, or left unused. Crucially, €3,991,591.25 is a maximum EU grant ceiling, not confirmed cash disbursed.",
+    "limitations": "CORDIS publishes headline ceilings and partner rows for 101016982, but does not disclose signed grant amendments, reallocation notices, or audited final EU cash disbursements."
+  },
+  "plain_english": {
+    "what_is_this": "A 13-partner European research project working on intelligent Automatic Sign Language Translation.",
+    "whats_the_issue": "Of the €3.99 million maximum EU grant ceiling, €120,681 is not assigned across the 13 listed partners.",
+    "why_might_that_happen": "Public EU records do not publish grant amendments showing whether the unassigned ceiling was redistributed, reduced, or left unused. A grant ceiling is a maximum budget, not cash spent."
+  },
+  "sources": [
+    {
+      "url": "https://cordis.europa.eu/project/id/101016982/en",
+      "title": "CORDIS Official Project Fact Sheet — EASIER (101016982)",
+      "source_type": "official_eu",
+      "accessed_date": "2026-12-30"
+    }
+  ]
+}

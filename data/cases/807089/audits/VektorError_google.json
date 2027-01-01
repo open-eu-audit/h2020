@@ -1,0 +1,43 @@
+{
+  "schema_version": "1.0",
+  "grant_id": "807089",
+  "programme": "H2020",
+  "snapshot_date": "2026-12-31",
+  "submitted_at": "2026-12-31T14:01:03Z",
+  "contributor": {
+    "github_handle": "VektorError",
+    "submission_method": "manual_pr"
+  },
+  "ai": {
+    "brand": "google",
+    "model": "Gemini Pro",
+    "prompt_version": "1.1"
+  },
+  "math_check": {
+    "eu_grant_ceiling_eur": 50224604.46,
+    "sum_partner_allocations_eur": 29309456.26,
+    "allocation_gap_eur": 20915148.2,
+    "partner_row_count": 38,
+    "verdict": "reproduced"
+  },
+  "assessment": {
+    "status": "explained",
+    "category": "other_documented_factor",
+    "confidence": "high",
+    "summary": "Official CORDIS data for H2020 grant 807089 (REG GAM 2018) lists a €50,224,604.46 maximum EU grant ceiling and €29,309,456.26 across 38 partner rows (difference €20,915,148.20). Under Official EU Accounting Rule EU-R4, Clean Sky 2 Joint Undertaking multi-annual Grant Agreements for Members (CS2-GAM) bundle biennial phases, Core Partners, and Linked Third Parties whose full split is omitted from CORDIS's flat organization.csv. A grant ceiling is a maximum legal commitment, not cash already disbursed.",
+    "limitations": "This audit verifies official EU open-data figures (grant ceilings and commitment totals), not non-public disbursement ledgers, bank transfers, or confidential grant amendment annexes."
+  },
+  "plain_english": {
+    "what_is_this": "A 38-partner European research project working on regional Aircraft.",
+    "whats_the_issue": "Clean Sky 2 multi-annual umbrella grant (€50.22M ceiling); flat EU CSV shows €29.31M across listed rows.",
+    "why_might_that_happen": "Under EU Accounting Rule EU-R4, Clean Sky 2 Joint Undertaking umbrella grants span multiple phases and linked third parties not broken out in the flat CORDIS partner table."
+  },
+  "sources": [
+    {
+      "url": "https://cordis.europa.eu/project/id/807089/en",
+      "title": "CORDIS Official Project Fact Sheet — REG GAM 2018 (807089)",
+      "source_type": "official_eu",
+      "accessed_date": "2026-12-30"
+    }
+  ]
+}

@@ -1,0 +1,43 @@
+{
+  "schema_version": "1.0",
+  "grant_id": "807081",
+  "programme": "H2020",
+  "snapshot_date": "2026-12-31",
+  "submitted_at": "2026-12-31T14:01:03Z",
+  "contributor": {
+    "github_handle": "VektorError",
+    "submission_method": "manual_pr"
+  },
+  "ai": {
+    "brand": "google",
+    "model": "Gemini Pro",
+    "prompt_version": "1.1"
+  },
+  "math_check": {
+    "eu_grant_ceiling_eur": 113184515.18,
+    "sum_partner_allocations_eur": 60113241.55,
+    "allocation_gap_eur": 53071273.63,
+    "partner_row_count": 69,
+    "verdict": "reproduced"
+  },
+  "assessment": {
+    "status": "explained",
+    "category": "other_documented_factor",
+    "confidence": "high",
+    "summary": "Official CORDIS data for H2020 grant 807081 (SYS GAM 2018) lists a €113,184,515.18 maximum EU grant ceiling and €60,113,241.55 across 69 partner rows (difference €53,071,273.63). Under Official EU Accounting Rule EU-R4, Clean Sky 2 Joint Undertaking multi-annual Grant Agreements for Members (CS2-GAM) bundle biennial phases, Core Partners, and Linked Third Parties whose full split is omitted from CORDIS's flat organization.csv. A grant ceiling is a maximum legal commitment, not cash already disbursed.",
+    "limitations": "This audit verifies official EU open-data figures (grant ceilings and commitment totals), not non-public disbursement ledgers, bank transfers, or confidential grant amendment annexes."
+  },
+  "plain_english": {
+    "what_is_this": "A 69-partner European research project working on systems ITD.",
+    "whats_the_issue": "Clean Sky 2 multi-annual umbrella grant (€113.18M ceiling); flat EU CSV shows €60.11M across listed rows.",
+    "why_might_that_happen": "Under EU Accounting Rule EU-R4, Clean Sky 2 Joint Undertaking umbrella grants span multiple phases and linked third parties not broken out in the flat CORDIS partner table."
+  },
+  "sources": [
+    {
+      "url": "https://cordis.europa.eu/project/id/807081/en",
+      "title": "CORDIS Official Project Fact Sheet — SYS GAM 2018 (807081)",
+      "source_type": "official_eu",
+      "accessed_date": "2026-12-30"
+    }
+  ]
+}

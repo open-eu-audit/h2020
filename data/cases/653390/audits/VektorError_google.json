@@ -1,0 +1,43 @@
+{
+  "schema_version": "1.0",
+  "grant_id": "653390",
+  "programme": "H2020",
+  "snapshot_date": "2026-12-29",
+  "submitted_at": "2026-12-30T00:20:14Z",
+  "contributor": {
+    "github_handle": "VektorError",
+    "submission_method": "manual_pr"
+  },
+  "ai": {
+    "brand": "google",
+    "model": "Gemini Pro",
+    "prompt_version": "1.0"
+  },
+  "math_check": {
+    "eu_grant_ceiling_eur": 4323978.75,
+    "sum_partner_allocations_eur": 4309342.8,
+    "allocation_gap_eur": 14635.95,
+    "partner_row_count": 11,
+    "verdict": "reproduced"
+  },
+  "assessment": {
+    "status": "unexplained_anomaly",
+    "category": "unexplained_allocation_gap",
+    "confidence": "high",
+    "summary": "Official EU CORDIS records for Horizon 2020 RIA grant 653390 (IMPROVER — Improved risk evaluation and implementation of resilience concepts to critical infrastructure, coordinated by RISE RESEARCH INSTITUTES OF SWEDEN AB) reproduce an arithmetic allocation gap of €14,635.95: the maximum EU grant ceiling is €4,323,978.75, while net EU allocations across all 11 listed partner row(s) sum to €4,309,342.80. Public CORDIS records do not disclose how this €14,635.95 difference was reallocated, amended, or left unused. Crucially, €4,323,978.75 is a maximum EU grant ceiling, not confirmed cash disbursed.",
+    "limitations": "CORDIS publishes headline ceilings and partner rows for 653390, but does not disclose signed grant amendments, reallocation notices, or audited final EU cash disbursements."
+  },
+  "plain_english": {
+    "what_is_this": "A 11-partner European research project working on improved risk evaluation and implementation of resilience concepts to critical infrastructure.",
+    "whats_the_issue": "Of the €4.32 million maximum EU grant ceiling, €14,636 is not assigned across the 11 listed partners.",
+    "why_might_that_happen": "Public EU records do not publish grant amendments showing whether the unassigned ceiling was redistributed, reduced, or left unused. A grant ceiling is a maximum budget, not cash spent."
+  },
+  "sources": [
+    {
+      "url": "https://cordis.europa.eu/project/id/653390/en",
+      "title": "CORDIS Official Project Fact Sheet — IMPROVER (653390)",
+      "source_type": "official_eu",
+      "accessed_date": "2026-12-30"
+    }
+  ]
+}

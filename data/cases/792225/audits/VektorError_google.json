@@ -1,0 +1,43 @@
+{
+  "schema_version": "1.0",
+  "grant_id": "792225",
+  "programme": "H2020",
+  "snapshot_date": "2026-12-29",
+  "submitted_at": "2026-12-30T11:49:45Z",
+  "contributor": {
+    "github_handle": "VektorError",
+    "submission_method": "manual_pr"
+  },
+  "ai": {
+    "brand": "google",
+    "model": "Gemini Pro",
+    "prompt_version": "1.0"
+  },
+  "math_check": {
+    "eu_grant_ceiling_eur": 229761.0,
+    "sum_partner_allocations_eur": 229761.0,
+    "allocation_gap_eur": 0.0,
+    "partner_row_count": 2,
+    "verdict": "reproduced"
+  },
+  "assessment": {
+    "status": "explained",
+    "category": "clean_match",
+    "confidence": "high",
+    "summary": "Official EU CORDIS records for Horizon 2020 MSCA-IF-GF grant 792225 (BIVIUM — Standing at the Crossroads: Doubt in Early Modern Italy (1500-1560), coordinated by UNIVERSITA CA' FOSCARI VENEZIA) reproduce an exact arithmetic match: the maximum EU grant ceiling of €229,761.00 equals the exact sum of net EU allocations across all 2 listed partner row(s) (€229,761.00, allocation gap €0.00). Live CORDIS verification confirms the grant is closed after completing its scheduled term with no termination flag. Headline ceilings represent maximum EU commitments rather than audited final cash disbursements.",
+    "limitations": "CORDIS publishes maximum EU grant ceilings and partner allocations for 792225, but does not disclose actual interim or final cash disbursements, national co-funding payouts, or internal financial audit statements."
+  },
+  "plain_english": {
+    "what_is_this": "A 2-partner European research training network studying standing at the Crossroads: Doubt in Early Modern Italy.",
+    "whats_the_issue": "No discrepancy: all 2 listed partner allocations match the €229,761 maximum EU grant ceiling to the cent, and the grant is marked closed normally.",
+    "why_might_that_happen": "This is a clean-control check confirming the public partner table adds up exactly to the EU ceiling. Grant ceilings are maximum budgets, not final cash spent."
+  },
+  "sources": [
+    {
+      "url": "https://cordis.europa.eu/project/id/792225/en",
+      "title": "CORDIS Official Project Fact Sheet — BIVIUM (792225)",
+      "source_type": "official_eu",
+      "accessed_date": "2026-12-30"
+    }
+  ]
+}

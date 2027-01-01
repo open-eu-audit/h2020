@@ -1,0 +1,43 @@
+{
+  "schema_version": "1.0",
+  "grant_id": "958478",
+  "programme": "H2020",
+  "snapshot_date": "2026-12-29",
+  "submitted_at": "2026-12-30T00:20:14Z",
+  "contributor": {
+    "github_handle": "VektorError",
+    "submission_method": "manual_pr"
+  },
+  "ai": {
+    "brand": "google",
+    "model": "Gemini Pro",
+    "prompt_version": "1.0"
+  },
+  "math_check": {
+    "eu_grant_ceiling_eur": 9758587.5,
+    "sum_partner_allocations_eur": 9533996.29,
+    "allocation_gap_eur": 224591.21,
+    "partner_row_count": 23,
+    "verdict": "reproduced"
+  },
+  "assessment": {
+    "status": "unexplained_anomaly",
+    "category": "unexplained_allocation_gap",
+    "confidence": "high",
+    "summary": "Official EU CORDIS records for Horizon 2020 IA grant 958478 (EnerMan — ENERgy-efficient manufacturing system MANagement, coordinated by CENTRO RICERCHE FIAT SCPA) reproduce an arithmetic allocation gap of €224,591.21: the maximum EU grant ceiling is €9,758,587.50, while net EU allocations across all 23 listed partner row(s) sum to €9,533,996.29. Public CORDIS records do not disclose how this €224,591.21 difference was reallocated, amended, or left unused. Crucially, €9,758,587.50 is a maximum EU grant ceiling, not confirmed cash disbursed.",
+    "limitations": "CORDIS publishes headline ceilings and partner rows for 958478, but does not disclose signed grant amendments, reallocation notices, or audited final EU cash disbursements."
+  },
+  "plain_english": {
+    "what_is_this": "A 23-partner European research project working on ENERgy-efficient manufacturing system MANagement.",
+    "whats_the_issue": "Of the €9.76 million maximum EU grant ceiling, €224,591 is not assigned across the 23 listed partners.",
+    "why_might_that_happen": "Public EU records do not publish grant amendments showing whether the unassigned ceiling was redistributed, reduced, or left unused. A grant ceiling is a maximum budget, not cash spent."
+  },
+  "sources": [
+    {
+      "url": "https://cordis.europa.eu/project/id/958478/en",
+      "title": "CORDIS Official Project Fact Sheet — EnerMan (958478)",
+      "source_type": "official_eu",
+      "accessed_date": "2026-12-30"
+    }
+  ]
+}

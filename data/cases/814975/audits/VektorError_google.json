@@ -1,0 +1,43 @@
+{
+  "schema_version": "1.0",
+  "grant_id": "814975",
+  "programme": "H2020",
+  "snapshot_date": "2026-12-29",
+  "submitted_at": "2026-12-30T00:20:14Z",
+  "contributor": {
+    "github_handle": "VektorError",
+    "submission_method": "manual_pr"
+  },
+  "ai": {
+    "brand": "google",
+    "model": "Gemini Pro",
+    "prompt_version": "1.0"
+  },
+  "math_check": {
+    "eu_grant_ceiling_eur": 12209148.33,
+    "sum_partner_allocations_eur": 12137664.89,
+    "allocation_gap_eur": 71483.44,
+    "partner_row_count": 27,
+    "verdict": "reproduced"
+  },
+  "assessment": {
+    "status": "unexplained_anomaly",
+    "category": "unexplained_allocation_gap",
+    "confidence": "high",
+    "summary": "Official EU CORDIS records for Horizon 2020 IA grant 814975 (LASH FIRE — Legislative Assessment for Safety Hazards of Fire and Innovations in Ro-ro ship Environment, coordinated by RISE RESEARCH INSTITUTES OF SWEDEN AB) reproduce an arithmetic allocation gap of €71,483.44: the maximum EU grant ceiling is €12,209,148.33, while net EU allocations across all 27 listed partner row(s) sum to €12,137,664.89. Public CORDIS records do not disclose how this €71,483.44 difference was reallocated, amended, or left unused. Crucially, €12,209,148.33 is a maximum EU grant ceiling, not confirmed cash disbursed.",
+    "limitations": "CORDIS publishes headline ceilings and partner rows for 814975, but does not disclose signed grant amendments, reallocation notices, or audited final EU cash disbursements."
+  },
+  "plain_english": {
+    "what_is_this": "A 27-partner European research project working on legislative Assessment for Safety Hazards of Fire and Innovations in Ro-ro ship Environment.",
+    "whats_the_issue": "Of the €12.21 million maximum EU grant ceiling, €71,483 is not assigned across the 27 listed partners.",
+    "why_might_that_happen": "Public EU records do not publish grant amendments showing whether the unassigned ceiling was redistributed, reduced, or left unused. A grant ceiling is a maximum budget, not cash spent."
+  },
+  "sources": [
+    {
+      "url": "https://cordis.europa.eu/project/id/814975/en",
+      "title": "CORDIS Official Project Fact Sheet — LASH FIRE (814975)",
+      "source_type": "official_eu",
+      "accessed_date": "2026-12-30"
+    }
+  ]
+}
